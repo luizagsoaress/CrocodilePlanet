@@ -1,0 +1,626 @@
+{
+  "termo": "Caiman_crocodilus",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/john_white/john_white_reptiles/scaiman1/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Caiman"
+    },
+    {
+      "rank": "Species",
+      "nome": "Caiman crocodilus"
+    }
+  ],
+  "autor": "By Kayla Terry",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "Caiman crocodilus , the spectacled, common, or brown caiman, is a crocodilian native to northern South America, Central America, and certain parts of the Caribbean. They are native to the following countries: Brazil, Colombia, Costa Rica, Ecuador, El Salvador, French Guiana, Guatemala, Guyana, Honduras, Mexico, Nicaragua, Panama, Peru, Suriname, Trinidad, Tobago, and Venezuela. They have been introduced into Florida, Cuba, and Puerto Rico."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "nearctic",
+          "qualificadores": [
+            "introduced"
+          ]
+        },
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "neotropical",
+          "qualificadores": [
+            "native"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "Spectacled caimans are found in freshwater habitats as well as some salt water habitats. Rivers and wetlands, usually slow moving water, are preferred. They are found in both deep and shallow water, as they only need enough depth to submerge their bodies."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "tropical"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "terrestrial"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "saltwater or marine"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "coastal"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "brackish water"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "marsh"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "swamp"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "bog"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "riparian"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "estuarine"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range elevation",
+          "valores": [
+            "800 (high) m",
+            "2624.67 (high) ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "Spectacled caimans are small to medium-sized crocodilians generally 1.5 to 2.1 meters in length. Historically, maximum reported length was 3 m. At current levels of exploitation, few specimens exceed 2.5 m in length. Females are smaller than males. Average adults are a dull olive to nearly black in color with variable yellow or black crossbands. They have long snouts and their fourth mandibular tooth is not visible from the outside of their closed jaw. Juveniles are yellowish in color with darker bands and spots. A feature that helps to distinguish Caiman crocodilus from other, sympatric crocodilians is the presence of a bony infra-orbital bridge between the eyes. Subspecies vary in color and skull size."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "heterothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range mass",
+          "valores": [
+            "7 to 58 kg",
+            "15.42 to 127.75 lb"
+          ]
+        },
+        {
+          "titulo": "Average mass",
+          "valores": [
+            "40 kg",
+            "88.11 lb"
+          ]
+        },
+        {
+          "titulo": "Range length",
+          "valores": [
+            "1.5 to 3 m",
+            "4.92 to 9.84 ft"
+          ]
+        },
+        {
+          "titulo": "Average length",
+          "valores": [
+            "2 m",
+            "6.56 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "Some weeks after courtship and copulation, with internal fertilization, females lay their oval, hard-shelled eggs in a newly made mound of leaf litter and other vegetation. Once the eggs are laid, the female will cover the nest. Females, and sometimes males, guard their eggs against nest predators. Temperature influences sex determination during incubation. An average nest temperature of 30 degrees C will produce mostly females and 34 degrees will produce mostly males. After an incubation period of 65 to 104 days the babies will hatch out of their eggs and move to the nearest water, with some help from their parents. Once the juveniles have hatched, they will stay near their parents for about 1.5 years. Juveniles then grow to adult size at around 1.2 to 1.4 meters in length. Once juveniles reach minimum adult size, they are able to reproduce. If they survive long enough, they can continue to grow until reaching a size that may exceed 2.4 meters."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "Mating typically occurs in the wet season from April to August, depending on local climatic conditions. Males can breed with multiple females and females can breed with multiple males. Courtship behavior involves prospective mates swimming together, rubbing backs, bellowing, touching snouts, circling each other, and bubble-blowing. Both sexes use these behaviors to attract their mates. After a female mates with a male she will build a nest in the males territory. There, the male and female will guard the nest, eggs, young, once they are hatched.",
+        "Spectacled caimans reach sexual maturity at sizes of about 1.2 meters for females and 1.4 meters for males, corresponding to from 4 to 7 years old. Social status affects growth rate and reproduction. Some younger, smaller caimans will be unable to mate because of social stress because of the presence of larger, more dominant caimans. Courtship and copulation occurs between May and August. Eggs are laid from July to November, depending on local climatic conditions. Females lay from 10 to 30 eggs. Incubation usually requires between 65 and 104 days. Sex is determined by temperature in the nest about midway through incubation. The decomposing vegetation in the nest, which may be a meter high and 2 meters in diameter, may help retain temperatures at the proper level. After hatching, the parents may excavate the juveniles from the nest and help them out of the eggshell. Once emerged, juveniles stay near their parents for approximately 1.5 years, receiving some protection from predators.",
+        "After copulation, females, sometimes assisted by males, build a nest out of leaf litter. Females lay their eggs in the nest and then cover it with more leaf litter. Females, and occasionally males, guard the nest from predators until they hear the babies call with grunt-like squeaks. Females then help uncover eggs and break the shells open to get the juveniles out. At that point, juveniles stay near their mother, and sometimes within the male parent's territory, for around 1.5 years for additional protection from predators. The parents may incidentally provide some food scraps for the juveniles but, for the most part, juvenile caimans catch food for themselves. After about 1.5 years with their parents, juveniles disperse from their parent's territory. In some situations, young caimans remain closer to their parents for longer periods."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "polygynandrous (promiscuous)"
+        },
+        {
+          "grupo": "Mating System",
+          "keyword": "cooperative breeder"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "iteroparous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-fertilization",
+          "qualificadores": [
+            "provisioning",
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "provisioning female",
+            "protecting male female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-independence",
+          "qualificadores": [
+            "provisioning female",
+            "protecting female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "Spectacled caimans breed for about four months during the wet season each year."
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "Spectacled caimans breed from May through August."
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "10 to 40"
+          ]
+        },
+        {
+          "titulo": "Average number of offspring",
+          "valores": [
+            "22"
+          ]
+        },
+        {
+          "titulo": "Range gestation period",
+          "valores": [
+            "65 to 104 days"
+          ]
+        },
+        {
+          "titulo": "Average time to independence",
+          "valores": [
+            "1.5 years"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (female)",
+          "valores": [
+            "4 to 7 years"
+          ]
+        },
+        {
+          "titulo": "Average age at sexual or reproductive maturity (female)",
+          "valores": [
+            "6 years"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (male)",
+          "valores": [
+            "4 to 7 years"
+          ]
+        },
+        {
+          "titulo": "Average age at sexual or reproductive maturity (male)",
+          "valores": [
+            "6 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "There is very little known about the lifespan of Caiman crocodilus . The longest known lifespan in the wild was estimated at about 60 years old. However, 30 to 40 years might be more normal. The average captive lifespan is 20 years, with a minimum record of 24 years."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Range lifespan Status: wild",
+          "valores": [
+            "60 (high) years"
+          ]
+        },
+        {
+          "titulo": "Range lifespan Status: captivity",
+          "valores": [
+            "24 (high) years"
+          ]
+        },
+        {
+          "titulo": "Typical lifespan Status: wild",
+          "valores": [
+            "30 to 40 years"
+          ]
+        },
+        {
+          "titulo": "Average lifespan Status: captivity",
+          "valores": [
+            "20 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "Spectacled caimans live in loose-knit groups but are generally solitary except during mating season. They stay in the same territory and remain immobile for most of the day. During the heat of mid-day they stay submerged, morning to early afternoon they bask on the shore. They are able to rapidly respond to certain situations like catching prey. Spectacled caimans typically feed at night. During mating season, they become territorial and aggressive. Social rank is determined by size, with larger animals being more dominant. Animals with higher social rank tend to have more mating chances during mating season.",
+        "Home ranges are not large and spectacled caimans generally stay in their home ranges throughout the year. Home range size varies with the structure and richness of the habitat."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "nocturnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "crepuscular"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "sedentary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "solitary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "territorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "dominance hierarchies"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "Spectacled caimans use taste, touch, sound, and visual senses for social and reproductive communication. The ability to detect vibrations in the water may aid in prey detection."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "chemical"
+        },
+        {
+          "grupo": "Other Communication Modes",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "chemical"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "Spectacled caimans are carnivorous generalists. Prey items change as they grow from smaller to larger caimans. Prey can include insects, snails, shrimp, crabs, fish, lizards, snakes, turtles, birds, and mammals. Spectacled caimans have at least 105 prey items reported in their diet. Cannibalism can occur, especially under drought conditions, when many caimans of different sizes are concentrated in small areas. However this species can be surprisingly unaggressive and tolerant of temporarily dense concentrations during the dry season."
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore",
+            "insectivore",
+            "eats non-insect arthropods",
+            "molluscivore",
+            "scavenger"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "birds"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mammals"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "amphibians"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "carrion"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "terrestrial non-insect arthropods"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mollusks"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "aquatic crustaceans"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "During nesting time, tegu lizards ( Tupinambis sp.) can destroy up to 80% of caiman nests in some places. Coatis ( Nasua narica ) and foxes also raid nests. Juveniles are eaten by large fish, wading birds, large snakes, and other crocodilians. Adult spectacled caimans are able to defend themselves from most potential predators, except humans."
+      ],
+      "keywords": [
+        {
+          "grupo": "Anti-predator Adaptations",
+          "keyword": "cryptic"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "tegu lizards ( Tupinambis teguixin )",
+            "coatimundis ( Nasua narica )",
+            "herons ( Ardeidae )",
+            "large fish ( Actiinopterygii )",
+            "other crococilians ( Crocodilia )",
+            "anacondas ( Eunectes sp.)",
+            "humans ( Homo sapiens )"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "Spectacled caimans are predators of aquatic invertebrates, fish, and other aquatic and shoreline vertebrates. In their native range they are important members of riparian shoreline and aquatic communities. Where spectacled caimans have been introduced outside of their normal range, spectacled caimans may have unpredictable, perhaps deleterious effects on prey species."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "Within their native range, spectacled caimans are usually the most abundant crocodiles and are the most heavily harvested species by humans for the hide industry."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "pet trade"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "food"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "body parts are source of valuable material"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "controls pest population"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "Spectacled caimans are potentially dangerous to humans and pets, and they occasionally attack livestock. Their smaller size compared to other crocodilians makes them less of a threat. They become shy and avoid humans in areas where they are frequently hunted. Spectacled caimans have been introduced outside their natural range, such as in southern Florida, and possible negative effects on local naive wildlife are in need of study."
+      ],
+      "keywords": [
+        {
+          "grupo": "Negative Impacts",
+          "keyword": "injures humans",
+          "qualificadores": [
+            "bites or stings"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "In 1986 and 1988 spectacled caimans were listed by the United States Fish and Wildlife Service as a threatened species. This was due to increased hunting pressure on their populations. Caimans are heavily harvested for their skins to make leather products. The pet and curio trade has also had some degree of responsibility for local population declines. Spectacled caiman populations are still relatively stable in some parts of their range, although they are severely depleted or extirpated in many local areas, especially near human population centers."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Lower Risk - Least Concern More information"
+          ]
+        },
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Lower Risk - Least Concern More information"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "Threatened Threatened"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix II"
+          ]
+        },
+        {
+          "titulo": "State of Michigan List",
+          "valores": [
+            "No special status"
+          ]
+        }
+      ]
+    }
+  ]
+}

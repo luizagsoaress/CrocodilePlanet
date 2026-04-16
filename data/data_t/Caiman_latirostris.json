@@ -1,0 +1,514 @@
+{
+  "termo": "Caiman_latirostris",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/jerry_gingerich/17broadsnoutedcaiman-4alt/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Caiman"
+    },
+    {
+      "rank": "Species",
+      "nome": "Caiman latirostris"
+    }
+  ],
+  "autor": "By Kelsey Rayburn",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "Broad-snouted caimans ( Caiman latirostris ) are found in northeastern South America. Their geographic range extends from northeast Argentina to southeastern Bolivia and Paraguay to the northern portion of Uruguay. This species thrives in swampy slow-moving freshwater and warmer climates."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "neotropical",
+          "qualificadores": [
+            "native"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "Broad-snouted caiman habitat overlaps with that of Yacare caimans ( Caiman yacare ). In places where overlap occurs, C. latirostris has adapted to life in mangroves with heavy vegetation, swamps and they have been increasingly found in cattle stock ponds. They are also often found in drainage ditches from the Atlantic ocean. Both species are found at elevations of approximately 600 m. This seems to be due to their darker coloration, which allows each species to absorb more sunlight and to regulate their body temperatures at higher, cooler elevations."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "tropical"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "terrestrial"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "brackish water"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "swamp"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "agricultural"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "estuarine"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range elevation",
+          "valores": [
+            "600 (high) m",
+            "1968.50 (high) ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "Broad-snouted caimans are medium-sized crocodilians with a reported maximum length of 3.5 m. Average length is 2 m in captivity. Compared to related species like black caimans ( Melanosuchus niger ), which can exceed 5m in length, broad-snouted caimans are considered small. Their coloration ranges from black and brown to an olive-greenish hue. They have a tubercle, a small projection of the scales, between the eyes. Broad-snouted caimans have soft hides that are one of the most highly coveted of all crocodile skins. It is a subject of debate wether or not true subspecies exists. Some say Argentinian populations of C. latirostris that are small (less than 2m) should be classified as C. latirostris chacoensis ."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "heterothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range length",
+          "valores": [
+            "3.5 (high) m",
+            "11.48 (high) ft"
+          ]
+        },
+        {
+          "titulo": "Average length",
+          "valores": [
+            "2 m",
+            "6.56 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "Embryos of C. latirostris hatch after 70 days. Embryos have a notochord by day 2, blood vessels are present by day 5, and limbs are starting to form around day 18. From day 60 on, not much new development occurs, the yolk sac becomes nourishhment for the embryo and the yolk scar begins to form. Sex is determined by temperature. There is a specific period during incubation where the egg can become either sex with the application or reduction of heat. After this temperature sensitive period the sex can no longer be changed. All C. latirostris eggs incubated at temperatures of 29 to 31 degrees become females, while hatchlings incubated at 33 degrees are all males."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "Mating behavior in broad-snouted caimans is not well described in the literature.",
+        "Each clutch contains between 20 and 50 eggs. Nest predation decreases clutch size and sometimes larger broad-snouted caimans will eat hatchlings and eggs. The gestation period is about 70 days. The gestational period has been broken down in 28 phases or steps of development that monitor size and the specialization of tissues. It is thought that the first rains may stimulate ovulation in female broad-snouted caimans. Other crocodilians of similar size to C. latirostris have hatchlings that measure an average of 30 g at birth.",
+        "The age of sexual reproduction is not yet known, though females as young a 4 years, 10 months have laid eggs. The hatchlings emerge as small versions of mature broad-snouted caimans.",
+        "Though broad-snouted caiman mothers invest in their young through supplying eggs with nutrition and building and protecting nests, it is unknown how long that investment lasts or when independence is achieved. A female C. latirostris is very protective of her nest and will guard it with some help from the father (only seen in captive populations). Hatchlings communicate with their mother through hatching calls a few days prior to hatching. Similar to other reptiles, they have an egg tooth on the top of the snout, with which they chip at the egg. Mothers may gently take the egg in her jaws and apply slight pressure in order to help crack the egg. There may be some protection of young after hatching, as in other crocodilians."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "polygynandrous (promiscuous)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "iteroparous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "induced ovulation"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "male parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "female parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-fertilization",
+          "qualificadores": [
+            "protecting male"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "provisioning female",
+            "protecting male female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-weaning/fledging",
+          "qualificadores": [
+            "provisioning female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "Broad snouted caimans breed during the rainy season each year. It is thought that the first rains stimualte ovulation in females."
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "Breeding and nesting vary by region. In Brazil, breeding occurs from August to January. In Uruguay they breed in January and, in Argentina, these caimans breed from January to March."
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "20 to 50"
+          ]
+        },
+        {
+          "titulo": "Average number of offspring",
+          "valores": [
+            "30"
+          ]
+        },
+        {
+          "titulo": "Average gestation period",
+          "valores": [
+            "70 days"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (female)",
+          "valores": [
+            "4 to 10 years"
+          ]
+        },
+        {
+          "titulo": "Average age at sexual or reproductive maturity (female)",
+          "valores": [
+            "5 years"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (male)",
+          "valores": [
+            "4 to 6 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "Broad-snouted caimans have been reported to live 22 years (maximum lifespan) in captivity."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Range lifespan Status: captivity",
+          "valores": [
+            "22 (high) years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "Broad-snouted caimans are prized for their ultra-soft hides and have been sought after by hunters for the last 100 years. As a result, a large portion of broad-snouted caimans today live in captive ranching programs in South America. Much less is known about broad-snouted caimans in the wild. A recent observation of this species in the wild, however, described its exhibition of passive feeding behavior. One caiman sat, mouth open, under a small flow of water. Every few minutes, prey would land in its mouth and it would close and swallow. More research will be conducted, as this was only observed in one individual.",
+        "It has been suggested that there may be differences in behavior between captive and wild populations. For example, in captive populations, C. latirostris males sometimes aid females with nest-building. This behavior has never been documented in wild populations.",
+        "These crocodilians are thought to have a established home ranges, as they are highly territorial when approached. However, territory size has not yet been documented."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "crepuscular"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "sedentary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "aestivation"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "solitary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "territorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "dominance hierarchies"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "Specific information on broad-snouted caimans is not available. Crocodilian communication has received relatively little study. However, among several species, different calls have been identified. It is known that crocodilians communicate acoustically and that most noises are short, monosyllabic, and very repetitive. They become less vocal as they mature.",
+        "There are two variations of calls, those of juveniles and those of adults. Juveniles emit hatching calls, which include the noises that can be heard pre-hatching. These calls function to maintain synchrony among hatchlings. One hatched they emit contact calls which aid in location and keeping them close together. Hatchlings also displays distress calls that may induce parental protection.",
+        "Among the adult population, communication dwindles with maturity, though audible communication is a large part of courtship rituals. Mates will bellow during courship, usually when the crocodile is in the water. Maternal growls are the way in which mothers communicate with their hatchlings while still in the egg and is thought to facilitate offspring recognition. Hisses may be used when the mother in defending her nest against predators, and may actually deter predators."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Other Communication Modes",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "chemical"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "Broad-snouted caimans have a diverse diet consisting of aquatic snails, small fish, and amphibians. As they mature, they are able to eat larger prey, such as larger fish, reptiles, and amphibians. The broad snout of these caimans are well-suited for crushing mollusc shells."
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore",
+            "molluscivore"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "amphibians"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mollusks"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "aquatic crustaceans"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "The only predator of mature broad-snouted caimans appears to be humans. Broad-snouted caimans are in high demand because of their skin, which is one of the softest available. They were poached nearly to extinction in the early's 1990's but have made a significant recovery due to ranching programs, like Proyecto Yacare in Argentina. Ranching programs harvest eggs and raise hatchlings to be reintroduced into the wild. Eggs and young broad-snouted caimans may be eaten by a wide variety of medium to large sized predators. Broad-snouted caimans are cryptically colored to prevent predators and prey from seeing them."
+      ],
+      "keywords": [
+        {
+          "grupo": "Anti-predator Adaptations",
+          "keyword": "cryptic"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "humans ( Homo sapiens )"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "Little is known about the roles these crocodilians play in their ecosystem. They are likely to be important predators of small animals in their aquatic habitats."
+      ],
+      "keywords": [
+        {
+          "grupo": "Ecosystem Impact",
+          "keyword": "creates habitat"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "Broad-snouted caimans are prized for their ultra-soft hides. Hunting in the 1990's led to severe population declines. This species was placed on the Endangered Species List in 1994. They are now making a recovery due to ranching programs."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "body parts are source of valuable material"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "In areas where their habitat overlaps with C. yacare , C. latirostris has colonized cattle stock ponds. Here they are considered a potential nuisance for farmers and their livestock."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "Commercial hunting has threatened wild populations of C. latirostris . Most hunting occurs for its skin, especially well-suited to tanning. Their skin is considered more valuable that that of other species of caiman. Caiman latirostris was placed on the Endangered Species List in 1994, as populations declined with over-hunting. This species continues to be listed in CITES Appendix I (threatened with extinction) throughout its natural range, except in Argentina, where populations have begun to rebound in response to ranching programs like Proyecto Yacare . As a result of ranching programs, Argentinian populations have been elevated to Appendix II status (no longer threatened with extinction, but a species for which trade needs to be controlled). Some illegal hunting of C. latirostris still occurs, but is considered less of a threat than in the past, because other species are more readily available for hunting. The size of wild C. latirostris populations is estimated at approximately 250,000 to 500,000 individuals. Currently, habitat destruction and water pollution are the greatest threat to C. latirostris populations, most notably deforestation for agriculture (land clearing and draining) and hydroelectric power throughout its range in Brazil and Uruguay."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Lower Risk - Least Concern More information"
+          ]
+        },
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Lower Risk - Least Concern More information"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "Endangered"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix I",
+            "Appendix II"
+          ]
+        },
+        {
+          "titulo": "State of Michigan List",
+          "valores": [
+            "No special status"
+          ]
+        }
+      ]
+    }
+  ]
+}

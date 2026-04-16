@@ -1,0 +1,551 @@
+{
+  "termo": "Paleosuchus_palpebrosus",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/jerry_gingerich/42dwarfcaiman-3alt/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Paleosuchus"
+    },
+    {
+      "rank": "Species",
+      "nome": "Paleosuchus palpebrosus"
+    }
+  ],
+  "autor": "By Heiry Choi",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "Paleosuchus palpebrosus , Cuvier's dwarf caiman, is most commonly found in the wetlands of Brazil, French Guiana, Surinam, Guyana, and Venezuela. Widespread throughout the Orinoco and Amazon basins, P. palpebrosus inhabit areas extending from Colombia, Venezuela, and the Guianas south to Sao Paulo and the upper Rio Paraguay in southern Brazil and west to the Rio Pastaza in Ecuador."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "neotropical",
+          "qualificadores": [
+            "native"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "This species can be found near rivers and inundated savanna areas including the Orinoco and Amazon rivers, as well as those in eastern Paraguay. This species prefers clean, clear, fast-moving streams or rivers in forested areas containing waterfalls and rapids. Paleosuchus palpebrosus mostly inhabit fordable freshwater, avoiding salty, briny waters. It likes cooler waters compared to other caimans. Across inhabited areas, P. palpebrosus has been known to occupy streams of varying sizes, where they are spotted resting near the shorelines. This species is also terrestrial, and has been seen relaxing on piles of small rocks and residing near decaying trees. Likewise, P. palpebrosus is known to dwell in burrows, which are up to 1.5-3.5 meters long. Populations in southern Brazil and Venezuela are limited to waters with very low nutrients. P. palpebrosus can be found resting on rocks, or in shallow water with its back exposed on the surface and its head facing the sun. Preferring colder temperatures, they can survive in cool conditions (as low as 6 degrees Celsius)."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "tropical"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "terrestrial"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Terrestrial Biomes",
+          "keyword": "savanna or grassland"
+        },
+        {
+          "grupo": "Terrestrial Biomes",
+          "keyword": "forest"
+        },
+        {
+          "grupo": "Terrestrial Biomes",
+          "keyword": "rainforest"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "marsh"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "swamp"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "riparian"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "This species is the smallest of the alligator family. Males grow to about 1.3-1.5 meters, while the females grow to 1.2 meters. They can reach a mass of about 6-7 kg.",
+        "Paleosuchus palpebrosus retain a reddish-brown body color. The dorsal surface is mostly plain and nearly black, while the upper and bottom jaws are covered with several dark and light spots. The tail is marked with encircling bands to the tip. Most of these caimans have brown eyes, but some have also been known to have gold-yellow eyes. P. palpebrosus do not have the same dental formula as other caimans. Most caimans have 5 premaxillary teeth in the upper jaw, but this species only has 4. Scale characteristics allow the differentiations between all other species. P. palpebrosus has 17-20 longitudinal rows on their dorsal and its tail (double crest) has bands of 7-9 rows. Paleosuchus palpebrosus has more osteoderms (bony plates) covering its skin than any other species."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "heterothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range mass",
+          "valores": [
+            "6 to 7 kg",
+            "13.22 to 15.42 lb"
+          ]
+        },
+        {
+          "titulo": "Range length",
+          "valores": [
+            "1.2 to 1.5 m",
+            "3.94 to 4.92 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "When hatched, the young have almost the identical features as an adult. The sex of hatchlings is determined by the incubation temperature of the eggs. Differences in size can be used to differentiate the sexes. Growth continues throughout their lifespan. The fastest rate of growth occurs during the first 2 years, then declines with age thereafter. For the first 5 years, P. palpebrosus grow at a rate of 6-8 cm per year. It takes approximately 10 years to for one of these caimans to complete maturity and develop full adult characteristics."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "Courtship and copulation take place at the end of the dry season. At this time, the males, are seen to lift their heads high and hold their tails almost vertically out of the water. The males release what is described to be a \"roar\"-like sound. The description of the \"roaring\" varies, and it commonly heard as simply a grunt-like call. The varying sounds and noises indicate the actual complexity of mating rituals within this species. The male, which mates with multiple females, performs distinctive mating displays, then approaches any receptive female. Rather than during the day, P. palpebrosus prefer to mate during the night. Normally in shallow waters, copulation takes place with the female mounting the male and twisting her tail under his. The actual mating process can last anywhere between 5-10 minutes or even up to a whole day. It can also occur repeatedly over several days, after which both male and female settle in the water for a period. Most females are only able to breed once a year, but on the other hand, if bred in captivity and fed efficiently, the females are able to breed 2 or 3 times a year.",
+        "This species is reported to nest during the dry season, during the wet season, or all year round, depending on the locality. More specifically, studies show P. palpebrosus prefer to nest at the end of the dry season and the beginning of the rainy season in areas with warm climates. When ready to start nesting, the females stop feeding and begin the mating process. The females can lay around 10-25 eggs. Both female and male P. palpebrosus build nests for their eggs. These nests are made of soil, usually mud, blended with fresh and rotten leaves, small branches, and other vegetation. Like other caimans, this species is a mound-nester where the females lay their eggs and bury them underneath the mound. These nests are generally small in diameter and height. These eggs are white, long, and weigh anywhere from 61-70 grams. The eggs hatch after 90 days. The female opens the nest in response to vocalizations of the young from within the nests. After the young hatch from their eggs, they continue to stay beneath the debris of the nest for several days, staying away from the water. It is said that the adults open the nest and direct their young toward the water, but studies do show the lack of parental care. The general behavior of adult males are to leave once after the female lays her eggs. Males do not regularly stay near the females during the hatching or post-hatching period. Sexual maturity is dependent on size, and relates to age as it correlates with growth. When a male reaches a size of 1.1 meters, it has become sexually mature and the females are ready to breed when they are about 1 meter in length. For P. palpebrosus to become completely sexually mature, it could take more than 10 years.",
+        "The degree of parental care after hatching varies with local conditions. The nest is made by both parents. Studies show that the females remain with the hatchling group for only a few weeks before the hatchlings disperse. Then, the young are left alone and the mother leaves. The female rarely returns to her nesting site to search for her young, but can recognize them by smell. The nesting period is very dangerous for the young. Many predators lurk around nests to snatch eggs for food. In response, the female and male parents become defensive and take whatever action is necessary to guard their eggs. The female is always alert and remains near the nest during this period and will react to the slightest movement. Males do not regularly stay near the female during the hatching or post-hatching period. Furthermore, captive caimans are much more aggressive during their nesting period. The female can become very hostile and charge from the water at any sudden movement near the nest. She remains by the eggs for long periods, even without an apparent threat. Other defensive behaviors are tail slapping and splashing water by snapping their jaws. Sometimes, P. palpebrosus hatchlings are found alone or in pairs without any parental protection at all."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "polygynous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "iteroparous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "fertilization"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-fertilization",
+          "qualificadores": [
+            "provisioning"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "provisioning female",
+            "protecting male female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-weaning/fledging",
+          "qualificadores": [
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-independence",
+          "qualificadores": [
+            "protecting female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "Paleosuchus palpebrosus usually breed once a year. In captivity, however, when a female is well-fed, she can breed 2 or 3 times a year."
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "Nesting takes place at the end of the dry season and the beginning of the rainy season in warmer climates."
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "10 to 25"
+          ]
+        },
+        {
+          "titulo": "Range gestation period",
+          "valores": [
+            "4 to 5 months"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (female)",
+          "valores": [
+            "8 to 15 years"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (male)",
+          "valores": [
+            "8 to 15 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "The crocodilians are known to have long lifespans. Although P. palpebrosus adults are long lived, the exact longevity is not known. Generally, the adults have been known to live for 20-40 or more years. In captivity this species has a better longevity than of wild individuals."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Typical lifespan Status: wild",
+          "valores": [
+            "20 to 40 years"
+          ]
+        },
+        {
+          "titulo": "Typical lifespan Status: captivity",
+          "valores": [
+            "20 to 60 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "Paleosuchus palpebrosus is a social species with diverse and interesting behaviors. Like most crocodilians, they can convey social messages through sounds, postures, movements, smells, and touch. Although most crocodilians are somewhat social, P. palpebrosus are typically found alone or in pairs. When in pairs or small groups, P. palpebrosus are known to migrate long distances due to competition. Systematic studies of adults indicate that there are dominance hierarchies within groups. The most hostile and aggressive individuals appear to be the most dominant. These individuals control access to mates, nest sites, food, and living space. Dominance is asserted and maintained by social signals and displays. Challenges within a group may occur, but physical combat is rare. When threatened, this species may inflate its body to exaggerate size and begin to hiss defensively. Oftentimes, when an individual's status is challenged, they will compete with each other by holding their bodies in a vertical position above the water's surface, displaying their size to discourage their opponent from more aggression.",
+        "Dominant males defend territories from which they exclude other males. The defended resources include access to mates, nesting sites, and foraging areas. Territories may be defended all year round and vary in size with seasonal changes."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "terricolous"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "nocturnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "nomadic"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "daily torpor"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "territorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "social"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "dominance hierarchies"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "Communication begins in the egg and continues throughout their entire life. Sound, postures, motions, and touching are few of the many methods of communication in this species. Along with vocal signals, Paleosuchus palpebrosus communicate via nonverbal sounds, performing actions such as head-slapping or jaw-clapping at the water's surface. Like most caimans, P. palpebrosus males emit a grunt-like \"chumph\" sound by expelling air through the nostrils during courtship. When in water, exposure of the head, back, and tail above the surface conveys important information about an individual's social status and intent."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "chemical"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "P. palpebrosus is a nocturnal hunter, preferring to spend the daylight hours basking. The young feed on aquatic and shoreline insects of many species. Their food includes tadpoles, frogs, snails, crabs, shrimp, and small fish. Adults mainly consume tadpoles, frogs, snails, fish, small mammals, and a wide variety of insects. Diet changes with the size and age of this species. As an adult, there is an increase in the fish intake as well as a greater intake of small crabs, birds, reptiles, and small mammals. Like other crocodilians, P. palpebrosus experiment with their food, so they will capture whatever prey is available. Prey is usually swallowed whole or in large pieces. The stomach enzymes in crocodiles and alligators are so strong that pH levels are among the lowest ever recorded in any vertebrate. Another characteristic of P. palpebrosus is the amount of gastroliths (small stones) inside the stomach. The stones are found only in one chamber of the stomach, the gizzard, and this one chamber has walls with folds to permit expansion and contraction. It is said these gastroliths help in the process of digestion, the stones churn inside the stomach, breaking apart the food."
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore",
+            "insectivore"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "birds"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mammals"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "amphibians"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "terrestrial non-insect arthropods"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mollusks"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "terrestrial worms"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "aquatic crustaceans"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "The most dangerous time in a caiman's life is while it is still in the egg. Without protection, predators such as rats, procyonids , and other carnivores can hastily clean a nest of eggs. If the eggs hatch, the young are still at a high risk of predation. The young are taken primarily by wading birds , snakes , and a host of other carnivorous animals. Due to the large number of bony osteoderms underneath the scales, many predators are not able to swallow this species. The only predators of adult P. palpebrosus are large boas , green anacondas , and jaguars ."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "large rats ( Muridae )",
+            "procyonids ( Procyonidae )",
+            "opossums ( Didelphidae )",
+            "birds of prey ( Falconiformes )",
+            "other caimans ( Caiman )",
+            "snakes ( Serpentes )",
+            "herons ( Ardeidae )",
+            "green anacondas ( Eunectes murinus )",
+            "large boa constrictors ( Boa constrictor )",
+            "jaguars ( Panthera onca )"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "Cuvier's dwarf caiman is considered a \"keystone species\" that maintains ecosystem structure and function by selective predation on fish species (such as piranhas ) that if left unchecked, would transform the ecosystem. Although P. palpebrosus is small in size, it is known to have fewer predators than related species because of its uniquely armored and jagged skin."
+      ],
+      "keywords": [
+        {
+          "grupo": "Ecosystem Impact",
+          "keyword": "keystone species"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "Although the meat of P. palpebrosus is indeed very palatable, these small animals do not produce enough to be considered beneficial. The skin is also traded to a degree. However, alternatives are usually favored over the small and extremely tough hide of this dwarf caiman. Also hunting Cuvier's dwarf caiman is difficult due to their reclusive, solitary nature and their preference for densely forested habitat.",
+        "Small crocodilians such as Paleosuchus palpebrosus and Paleosuchus trigonatus are currently popular in the pet trade due to their relatively small and theoretically manageable size."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "pet trade"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "food"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "body parts are source of valuable material"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "This species has no negative economic affect on humans.",
+        "As pets, P. palpebrosus are notoriously hostile and cannot be handled comfortably. Bites from adults are exceedingly painful."
+      ],
+      "keywords": [
+        {
+          "grupo": "Negative Impacts",
+          "keyword": "injures humans",
+          "qualificadores": [
+            "bites or stings"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "Right now, P. palpebrosus is not considered in need of active conservation. The IUCN rates at as Lower Risk, and of Least Concern. However the species is listed in Appendix II of CITES, which regulates international trade in the animals or their parts. The recent removal of larger, dominant crocodilian species (e.g. Caiman crocodylus ) may have allowed smaller species like P. palpebrosus to expand into habitats from which it formerly was excluded."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Lower Risk - Least Concern More information"
+          ]
+        },
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Lower Risk - Least Concern More information"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "No special status"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix II"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Other Comments",
+      "paragrafos": [
+        "This species, P. palpebrosus , was first described by the Baron Cuvier in 1807 from Cayenne, French Guiana."
+      ],
+      "keywords": [],
+      "dados": []
+    }
+  ]
+}

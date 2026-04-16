@@ -1,0 +1,504 @@
+{
+  "termo": "Crocodylus_mindorensis",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/john_white/john_white_reptiles/phcroc/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Crocodylus"
+    },
+    {
+      "rank": "Species",
+      "nome": "Crocodylus mindorensis"
+    }
+  ],
+  "autor": "By Jamison Law",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "The Phillipine Crocodile, Crocodylus mindorensis , is historically indigenous throughout the Philippine islands including Dalupiri, Luzon, Mindoro, Masbate, Samar, Jolo, Negros, Busuanga and Mindanao. Recent surveys show it to be limited to northern Luzon and southwestern Mindanao islands."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "oriental",
+          "qualificadores": [
+            "native"
+          ]
+        },
+        {
+          "grupo": "Other Geographic Terms",
+          "keyword": "island endemic"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "Crocodylus mindorensis seems to prefer small wetlands, but has also been found in shallow natural ponds and marshes, man-made water reservoirs, shallow narrow creeks, littoral creeks and mangrove areas, and faster-flowing larger rivers in the mountains up to 850 m. They have been observed in both the Sierra Madre and Cordillera Mountains in fast flowing rivers with rapids and deep pools lined by limestone cliffs. The cliffs have caves thought to be used as hiding places. The Philippine crocodile has also been found to make burrows in sandy and clay river banks."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "tropical"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "brackish water"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "marsh"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "swamp"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "riparian"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "intertidal or littoral"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "caves"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range elevation",
+          "valores": [
+            "850 (high) m",
+            "2788.71 (high) ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "Crocodylus mindorensis is a relatively small species of freshwater crocodile. Hatchlings are golden-brown dorsally with transverse dark stripes, and are white on their ventral side. As they age the brown darkens. Compared to other crocodiles they have a relatively broad snout and heavy dorsal armor. The record length is 3.02 m, but most individuals are much smaller. Males mature at about 2.1 m, females at 1.3 m.",
+        "They have enlarged post occipital scales ranging from 4 to 6, transverse ventral scale rows ranging from 22 to 25, 12 transverse dorsal midbody scales, palatine-pterygoid sutures that are nearly transverse (never bisecting the pterygoid), cervical scalation, lateral scales of equal size arranged in longitudinal rows, and prominent nuchomarginal rows."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "heterothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range length",
+          "valores": [
+            "3.02 (high) m",
+            "9.91 (high) ft"
+          ]
+        },
+        {
+          "titulo": "Average length",
+          "valores": [
+            "2 m",
+            "6.56 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "Like all crocodilians, C. minodorensis exhibits temperature dependent sex determination. Utilizing artificial incubation, it has been observed that mostly females are produced at 30 to 31°C and mostly males at 33°C. In captivity, egg fertility rates were found to be 56% and 57% in Palawan and Negros,respectively, and hatching rates of fertile eggs were 45% and 51%. Egg fertility and hatching rates for 10 wild nests (201 eggs) on Luzon were comparatively higher at 75% and 70%, respectively, but wild egg hatching success in the Muleta River was 45.5% in one nest."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "The mating system of C. mindorensis has not been explicitly investigated, but it is common among crocodilians for males and females to have multiple mates.",
+        "Captive female and male Philippine crocodiles begin breeding when they are 1.3 meters and 2.1 meters in length, respectively, and about 15 kilograms. Mating and courtship occur in the dry season from December to May and egg laying occurs between April and August, peaking at the beginning of the rainy season in May or June. Philippine crocodiles lay their second clutch 4 to 6 months after the first, and can lay up to three clutches in a year. Clutch sizes vary between 7 and 33 eggs. Incubation periods in the wild for C. mindorensis are between 65 to 78, and 77 to 85 days in captivity.",
+        "Generally, female Philippine crocodiles build either hole nests, mound nests, or a combination of the two on river or pond banks that are 4 to 21 meters from the edge of the water. Mound nests are built during the dry season and typically consist of dried leaves, twigs, bamboo leaves, and soil, with a mean height of 55 cm, length of 2 m and width of 1.7 m (based on 4 nests in Luzon). After egg laying males and females take turns watching the nests, and females routinely visit their nests either early in the morning or late in the afternoon. Parental care by the female was observed at Silliman University in captivity for three months after hatching, but this has yet to be observed in wild Philippine crocodiles."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "polygynandrous (promiscuous)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "iteroparous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "fertilization"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "male parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "female parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "provisioning male female",
+            "protecting female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "Up to three clutches in a year with intervals between 4 and 6 months"
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "Breeding from December to May followed by egg laying between May and August"
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "7 to 33"
+          ]
+        },
+        {
+          "titulo": "Average number of offspring",
+          "valores": [
+            "25"
+          ]
+        },
+        {
+          "titulo": "Range gestation period",
+          "valores": [
+            "4 to 5 months"
+          ]
+        },
+        {
+          "titulo": "Average age at sexual or reproductive maturity (female)",
+          "valores": [
+            "10 years"
+          ]
+        },
+        {
+          "titulo": "Average age at sexual or reproductive maturity (male)",
+          "valores": [
+            "15 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "Data on the lifespan of C. mindorensis are lacking but crocodilians are thought to live as long as 70 to 80 years."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "Philippine crocodiles have been shown to be quite aggressive towards each other in captivity. Juveniles have displayed intra-speciﬁc aggressiveness in the wild and, according to field observations in northern Luzon, establish individual territories through aggressive interactions in their second year. However, intra-specific aggressiveness has not been observed among adults or between size or age classes, and sometimes pairs of adult crocodiles are seen basking and swimming together. Crocodiles have also been shown to use individual sites in larger rivers during the drier season when water levels and currents are low but congregate in shallow ponds and creeks during the wet season when river currents are high.",
+        "Radio telemetry from a breeding pair revealed the maximum daily movement for the male to be 4.3 km/day and 4 km/day for the female. The male travelled longer distances but less frequently. Habitats favorable to the crocodiles were characterized by waters with average flow velocity, minimum depth and maximum width. Behavioral studies in Dunoy Lake revealed that average distances among wild C. mindorensis , regardless of age, were found to be 20 meters. Areas with lake edge vegetation were found to be preferred by juveniles and hatchlings whereas areas with open water and large logs to bask were preferred by adults.",
+        "In northern Luzon home ranges recorded from radio-tagged crocodiles were shown to be over 1 to 6 kilometers of river."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "diurnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "migratory"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "territorial"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "There has been little study of communication or perception in C. mindorensis so general features applicable to crocodilians has been reported here. It is generally true that crocodilians' skin color can change depending on the environment or the crocodile's mood. Additionally, when the jaw is gaping, bright yellow or orange tongue colors may appear as social or warning signs. Crocodilians can achieve complex vocalizations by forcing exhaled air through a constriction by varying tensions in the muscles lining the glottis, and by expanding the throat via the hyoid apparatus, amplification can be achieved. It is thought that chemical detection is achieved on land when sensory epithelial cells detect chemicals as air passes through the sinuses and achieved in the water by the chemoreceptors lining the tongue. Communication has also been shown to involve pheromones secreted from the chin and paracloacal musk glands. Dome pressure receptors (DPRs) located on head scales, particularly around the jaws, and integumentary sense organs (ISOs), located on the caudal margin of body scales, rapidly alert the crocodile to potential prey by detecting pressure waves created by disturbances of the water surface. Crocodilians can detect frequencies ranging from below 10 Hz to over 10 kHz and, within particular bandwidths, sound pressure levels below -60 dB can be detected."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "chemical"
+        },
+        {
+          "grupo": "Other Communication Modes",
+          "keyword": "pheromones"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "chemical"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "Prey species that were observed for juvenile Philippine crocodiles included snails, shrimps, dragonﬂies, and small ﬁsh. Prey species for adults included large ﬁsh, pigs, dogs, \"civet cats\" (probably Asian palm civets ( Paradoxurus hermaphroditus ), possibly Malayan civets ( Viverra tangalunga )), snakes and water birds. True to the crocodile's opportunistic feeding behavior, a variety of prey was taken in captivity including marine and freshwater fish, pork, beef, chicken meat and offal. Smaller prey including shrimp, mince, and white mice were also taken by juveniles and hatchlings."
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore",
+            "insectivore"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "birds"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mammals"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "carrion"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mollusks"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "aquatic crustaceans"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "Adults of Crocodylus mindorensis have no reported predators other than humans. Larger saltwater crocodiles ( Crocodylus porosus ) might attack them, but the two species have been observed to co-occur in at least one location on Mindanao. By far the most dangerous predator for this species is Homo sapiens . People kill these animals for their skins and meat, and to protect their livestock and their own safety.",
+        "Eggs and hatchlings are much more vulnerable. Ants, monitor lizards ( Varanus ), pigs ( Sus ), dogs ( Canis lupus familiaris ), short-tailed mongooses ( Herpestes brachyurus ), rats ( Rattus ) and other animals may eat the eggs from unattended nests. Hatchlings are known to be attacked by rufous night herons ( Nycticorax caledonicus ), probably also large fish, monitor lizards, and in the past, the now rare and endangered Asian giant softshell turtle ( Pelochelys cantorii ).",
+        "Parental protection of the nest and hatchlings is an important anti-predator adaptation in this species. These animals are also cryptically colored."
+      ],
+      "keywords": [
+        {
+          "grupo": "Anti-predator Adaptations",
+          "keyword": "cryptic"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "monitor lizards ( Varanus )",
+            "short-tailed mongooses ( Herpestes brachyurus )",
+            "dogs ( Canis lupus familiaris )",
+            "ants ( Formicidae )",
+            "pigs ( Sus )"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "Very little is known about the ecology of this species, and the surviving wild population is very small. It is likely to be a top predator in freshwater foodwebs in the Philippines."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "Humans have killed Philippine crocodiles for their meat and hide; they were extensively harvested for the hides from the 1950s to 1970s. Now they are so rare that there is no organized harvesting."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "food"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "body parts are source of valuable material"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "This species can be a potential threat to livestock, though it is currently too rare to have a significant effect. It is not considered to be a direct threat to humans. In the Philippines it is often confused with the much larger and more dangerous saltwater crocodile ( Crocodylus porosus ), which is much more dangerous to people."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "The Philippine crocodile is nationally protected by the Republic Act 9147 (the Wildlife Act) since 2001, and the Protected Areas and Wildlife Bureau (PAWB) of the Department of Environment and Natural Resources (DENR) was made responsible for the protection of crocodiles and conservation of their habitat. The DENR created the 'Philippine Crocodile National Recovery Team' (PCNRT) under Special Order 2000-231, which is in charge of recovering C. mindorensis from near extinction. Since the first breeding facility at Silliman University Environmental Centre (SUEC), there have been other breeding programs established to promote the propagation of the Philippine crocodile including the Palawan Wildlife Rescue and Conservation Centre (PWRCC). The DENR also has many agreements with zoos in North America, Europe, and Australia for conservation programs. The Mabuwaya Foundation works through the Crocodile Rehabilitation, Observance, and Conservation (CROC) Project to educate the community about C. mindorensis and encourage its protection by establishing sanctuaries. Additionally, research programs are being implemented with Cagayan Valley Programme on Environment and Development (CVPED) and Dutch and Filipino students to continue adding to the knowledge base of the species. Public awareness is also raised by Mabuwaya via information and education (IEC) campaigns, which use passive (e.g. posters), active (e.g. lectures), and interactive methods (e.g. Q&A discussions)."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Critically Endangered"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "Endangered"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix I"
+          ]
+        },
+        {
+          "titulo": "State of Michigan List",
+          "valores": [
+            "No special status"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Other Comments",
+      "paragrafos": [
+        "Common names for the Philippine crocodile ( Crocodylus mindorensis ) include the Philippine freshwater crocodile, buwaya (general Philippines), bukarot (northern Luzon), and the Mindoro crocodile (as per the island it was first discovered on in 1935 by Karl Schmidt).",
+        "The species was first described by Schmidt in 1935, but for decades it was thought to be a subspecies of the New Guinea crocodile, Crocodylus novaeguineae . Only since Hall's paper in 1989 has it been widely recognized as a separate species."
+      ],
+      "keywords": [],
+      "dados": []
+    }
+  ]
+}

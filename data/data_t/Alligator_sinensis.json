@@ -1,0 +1,531 @@
+{
+  "termo": "Alligator_sinensis",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/david_blank/alligator2/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Alligator"
+    },
+    {
+      "rank": "Species",
+      "nome": "Alligator sinensis"
+    }
+  ],
+  "autor": "By Lauren Groppi",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "Currently, Chinese alligators reside naturally within the lower Yangtze River basin, located along the central Pacific coast of China. Historically, when populations were more numerous, they spread over much greater areas. Literature cites this species as early as the third century A.D., including reference that it lived in other areas of China and possibly even Korea. It was estimated in 1998 that the geographic range of Chinese alligators had decreased by over ninety percent in the past twenty years."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "oriental",
+          "qualificadores": [
+            "native"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "Chinese alligators live in a subtropical, temperate region. They live in wetlands and swamps, ponds, lakes, as well as freshwater rivers and streams."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "temperate"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "tropical"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "terrestrial"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "temporary pools"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "marsh"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "riparian"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "Chinese alligators are yellowish gray in color with pronounced black spotting of the lower jaw. They have four short claw-tipped limbs with five partially webbed toes on each limb. Their long, thick tail provides a primary locomotive force in the water. They have osteoderms, dermal bone lying over the epidermis used as armor, covering both the back and underside of the body. Unlike crocodiles, their fourth mandibular teeth in the lower jaw lie in sockets in the upper jaw, and are unexposed when the jaws are closed. Also characteristic of this species is the upturned snout. Similar to caimans , but unlike their closest relatives, American alligators ( Alligator mississippiensis ), Chinese alligators have a bony plate in the upper eyelid.",
+        "Juveniles appear very similar to adults with the exception that juveniles have distinctive yellow bands along their bodies. They have an average of five bands on their bodies, and eight on their tails. As adults mature, their coloring becomes less and less conspicuous.",
+        "Males have been recorded up to 2.2 m long from snout to tail, although the average size is 1.5 m. Females have been recorded up to 1.7 m, averaging around 1.4 m."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "heterothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range length",
+          "valores": [
+            "1.4 to 2.2 m",
+            "4.59 to 7.22 ft"
+          ]
+        },
+        {
+          "titulo": "Average length",
+          "valores": [
+            "1.4 - 1.5 m",
+            "ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "Young alligators begin development as hard-shelled eggs laid in a nest. Sex is determined by the temperature of the egg during incubation. Females are produced at lower incubation temperatures of below 28°C, while males are produced at higher temperatures of above 33°C. For this reason nests can produce a majority of one sex over the other based on the temperature of the nest. Similarly, nests can produce different sexes based upon what layer, how deep, or how shallow the egg was buried. The critical temperature for Chinese alligators, producing an even number of males and females is 31°C. The incubation period is approximately seventy days. Hatchlings weigh about 30 g and average slightly over 21 cm long.",
+        "Rapid growth occurs for the first five years of life. Reproductive maturity in Chinese alligators is reached after five to seven years. In captivity they are known to reproduce into their fifties."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "The mating season occurs annually in June, a month after the rainy season has begun. Both males and females will vocalize with a bellow or roar to communicate their location and find a mate. Another feature used in mating shared by both males and females is a musk gland under the lower jaw that produces an attractive scent. Male alligators are polygynous, a male may fertilize several females in one mating season. Females are known to have only one mate each season.",
+        "In July females make a mound nest out of surrounding vegetation and mud on land surrounding lakes or rivers. Females will use coordinated movements of the front and hind limbs to form a pile in the center just under 1 m high. Nests are often located near a burrow so that the mother can attend to her nest during incubation. She will lay an average of ten to forty eggs in a depression on top of the mound, and then cover them with more vegetation. Chinese alligators reach sexual maturity in 5 to 7 years.",
+        "Females guard the nest from surrounding predators, visiting it frequently, whereas males have no parental involvement. Hatchlings will emerge in September. Responding to their vocalizations, females will remove any debris covering the nest, and bring their offspring to the water. They may even help the hatchlings break out of their egg shells by slowly rolling them around in the mouth and lightly cracking the shell by pressing the egg between the roof of the mouth and tongue. Females are known to live with their young through the first winter, but little else is known about the specific interactions between adult Chinese alligators and their young."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "polygynous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "iteroparous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-fertilization",
+          "qualificadores": [
+            "provisioning",
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "provisioning female",
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-independence",
+          "qualificadores": [
+            "protecting female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "Chinese alligators breed once a year."
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "Mating occurs in June, followed by egg-laying in mid-July. The female guards the nest for the 70 day incubation period until the hatchlings emerge in September."
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "10 to 40"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (female)",
+          "valores": [
+            "5 to 7 years"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (male)",
+          "valores": [
+            "5 to 7 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "Both male and female Chinese alligators, once thought to live only into their 50's, have now reached into their 70's in captivity."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Average lifespan Status: wild",
+          "valores": [
+            "50 years"
+          ]
+        },
+        {
+          "titulo": "Average lifespan Status: captivity",
+          "valores": [
+            "70 years"
+          ]
+        },
+        {
+          "titulo": "Average lifespan Status: captivity",
+          "valores": [
+            "38.1 years Max Planck Institute for Demographic Research"
+          ]
+        },
+        {
+          "titulo": "Average lifespan Status: captivity",
+          "valores": [
+            "27.1 years Max Planck Institute for Demographic Research"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "Chinese alligators are dormant from late fall into early spring, when temperatures are cool. They create burrows on the banks of wetlands that are approximately 1 m deep, 0.3 m in diameter and 1.5 m long. Burrows are used throughout the year, but primarily in the winter. These burrows can also be very elaborate, and may house more than one alligator. Once they emerge from their burrows in April, they spend time basking in the sun to raise their body temperature, as they are ectotherms and cannot create their own heat. Once their body temperature has normalized, they return to their normal nocturnal ways. They are aquatic animals, and can also use the water to thermoregulate by staying in the upper water columns heated by the sun, or moving to shaded waters to cool off. Mating rituals occur in the spring. Chinese alligators are thought to be the most docile of the crocodilians ."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "nocturnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "sedentary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "hibernation"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "solitary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "territorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "dominance hierarchies"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "Chinese alligators use a bellowing sound, vocalized by both males and females, as a way to communicate location. Although this is used much more frequently during the mating season, it is also used at other times throughout the year. Both males and females use body language to communicate. One example of this is slapping the water with their lower jaws. Another is snapping their jaws as a warning signal. During mating, the male may create subaudible vibrations in the water to attract a mate. Also in mating, the female may rub up against the male to indicate she is ready to mate."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "chemical"
+        },
+        {
+          "grupo": "Other Communication Modes",
+          "keyword": "scent marks"
+        },
+        {
+          "grupo": "Other Communication Modes",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "chemical"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "Chinese alligators are nocturnal, carnivorous predators. Adults prey mostly on fish, snails, clams, as well as small mammals and waterfowl. There is some speculation that they may prey on turtles as well. Younger alligators will eat insects and other small invertebrates"
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore",
+            "insectivore",
+            "eats non-insect arthropods",
+            "molluscivore"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "birds"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mammals"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mollusks"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "Adult Chinese alligators have only one predator, humans. Although protected by law, they are still in danger of hunting by humans. Alligators are hunted for their meat and internal organs for alternative medicine use and also food. They are not hunted for skin because the skin on their bellies, customarily used as a textile in other crocodilian species, is covered in osteoderms and therefore inadequate.",
+        "Juvenile alligators and eggs are most at risk due to their size. Despite the protection of the mother alligator, the young ones are at a high risk of predation by other larger animals. These predators could be anything from other adult alligators to large birds and fish."
+      ],
+      "keywords": [
+        {
+          "grupo": "Anti-predator Adaptations",
+          "keyword": "cryptic"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "large birds ( Aves )",
+            "alligators ( Alligator sinensis )",
+            "large fish ( Actinopterygii )",
+            "humans ( Homo sapiens )"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "Due to their scarcity, Chinese alligators currently have little to no impact on the ecosystems in which they live. Historically they were important aquatic predators."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "Historically, humans used parts of Chinese alligators for alternative medicine, especially to treat afflictions of the gall bladder. They were also used as a food source. Because there are so few in the world today, they have little to no impact on humans."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "food"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "ecotourism"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "source of medicine or drug"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "Because of their docile nature, and limited abundance in the world, the possibility of attacks by Chinese alligators is highly unlikely. There have never been any attacks recorded by Chinese alligators. Despite this information, if provoked, it is possible that an alligator would attack, and should be considered potentially dangerous."
+      ],
+      "keywords": [
+        {
+          "grupo": "Negative Impacts",
+          "keyword": "injures humans",
+          "qualificadores": [
+            "bites or stings"
+          ]
+        },
+        {
+          "grupo": "Negative Impacts",
+          "keyword": "crop pest"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "Chinese alligators are a critically endangered species. They are currently on the IUCN Red List of threatened species, and have been since 1986. Previously, they were listed in the IUCN Amphibia-Reptilia Red Data Book. Habitat destruction is identified as the primary cause for their decline. Other factors include pollution and human intolerance and predation. Although they are fairly successful in captivity worldwide, there are thought to be less than 150 individuals alive in the wild today. Laws have been set in place to protect these animals, and luckily the small region in which they live is somewhat isolated. The Yangtze River basin floods every year, preventing its use as farm land and from permanent human residency. Although there has been much success in breeding Chinese alligators in captivity, little effort is being made to release captive bred individuals to replenish the wild population."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Critically Endangered More information"
+          ]
+        },
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Critically Endangered More information"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "Endangered"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix I"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Other Comments",
+      "paragrafos": [
+        "Other common names: English: Chinese alligator, Yangtze alligator; Chinese: Tou lung, Yow lung, T’o; French: alligator de Chine; German: China-alligator; Spanish: alligator de China."
+      ],
+      "keywords": [],
+      "dados": []
+    }
+  ]
+}

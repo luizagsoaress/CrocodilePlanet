@@ -1,0 +1,465 @@
+{
+  "termo": "Crocodylus_novaeguineae",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/jerry_gingerich/82newguineacroc-1alt/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Crocodylus"
+    },
+    {
+      "rank": "Species",
+      "nome": "Crocodylus novaeguineae"
+    }
+  ],
+  "autor": "By Vi Tran",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "New Guinea crocodiles are found in Papua New Guinea (mainland only) and in the Papua Province of Indonesia. This species has been divided into two genetically and morphologically distinct populations (northern and southern), divided by the main cordillera (central highlands) of New Guinea. Both forms are widespread and locally common, with the northern form being found in the Sepik and Ramu River systems and the southern form being found in the Fly and Bamu Rivers and their associated tributaries and lakes in the southwest region of the island, and the tidal forest zone of the Gulf of Papua in the south."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "australian",
+          "qualificadores": [
+            "native"
+          ]
+        },
+        {
+          "grupo": "Other Geographic Terms",
+          "keyword": "island endemic"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "New Guinea crocodiles inhabit freshwater lakes, swamps, and marshes. Larger crocodiles usually occupy main river channels, while juveniles and smaller individuals tend to inhabit nearby grassy wetlands. Seasonal changes in water levels have marked effects on population density and distribution."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "terrestrial"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "marsh"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "swamp"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range elevation",
+          "valores": [
+            "0 to 600 m",
+            "0.00 to 1968.50 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "This species is a small to medium-sized crocodile with maximum verifiable lengths of 3.5 m for males and 3 m for females. They have relatively narrow snouts and are brown to gray in color, with dark brown to black bands on their bodies and tails; banding is more visible on younger animals. These crocodiles have 66-68 teeth, of which 5 pairs are pre-maxillary, 13-14 are maxillary and 15 are mandibular.",
+        "Northern and southern populations of New Guinea crocodiles differ slightly in morphology. The premaxillary symphysis (a fibrocartilaginous joint) of Southern populations is longer than the maxillary symphysis, while northern populations exhibit premaxillary symphyses that are shorter than the maxillary symphysis. Southern populations have 4-6 post-occipital scales on the neck, while northern populations always have 4 post-occipital scales. Relative skull measurements, however, are comparable between similar-sized individuals of both populations.",
+        "New Guinea crocodiles can be morphologically distinguished from saltwater crocodiles ( Crocodylus porosus ) by differences in the number of belly scales and the arrangement of scales on the nape of the neck. Furthermore, these species tend to prefer different (but overlapping) habitats, with saltwater crocodiles occupying deep freshwater pools and fast-flowing, rocky streams up to 700 miles inland, as well as brackish and coastal areas, and New Guinea crocodiles being found mainly in inland river systems and freshwater swamps and marshes."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range length",
+          "valores": [
+            "3.0 to 3.5 m",
+            "9.84 to 11.48 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "Eggs are laid approximately two weeks after mating and incubation typically lasts for 12-13 weeks. Although the mode of gender determination has not been studied in this species specifically, it is nearly certain that they exhibit temperature-dependent sex determination, as do other crocodylians. In the closely related freshwater crocodile ( Crocodylus porosus ), intermediate incubation temperatures produce males, while lower and higher temperatures produce females."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "Courtship behavior of New Guinea crocodiles seems to be triggered by the onset of the rainy season. Courtship and mating has not been observed in the wild, but observations under captivity report that mating individuals display head contact, a submissive display by a male to a female. A male may also blow bubbles underneath a female's body. If a female is willing to mate, she will lift her snout out of the water. A male will then circle and swim over her, pushing her into the water, where mating takes place. Size-specific dominance breeding hierarchies have been observed in captivity.",
+        "Reproductive activities occur throughout the year, with most breeding occurring from September to December. Northern populations form their nests during the dry season (June-October), while southern populations nest during the wet season (November-May). All New Guinea crocodiles form mound nests. Eggs are deposited in a central chamber, with a constant temperature maintained by the decomposition of surrounding organic materials. The majority of nests are constructed on land, above the previous year's high water mark and under the protection of overhanging vegetation, although some are built on floating masses of vegetation. Clutch and egg sizes vary depending on the population, with southern individuals laying fewer, larger eggs that hatch into larger juveniles. Clutch sizes can range from 10 to 48 eggs, with an average incubation time of 83 to 91 days. Egg mass averages 19.8-150.5 g, with a length of 60.0-116.0 mm and a diameter of 37.5-52.3 mm. Eggs exhibit high levels of mortality, due in large part to the high risk of nest flooding, as well as predation. The exact age at which New Guinea crocodiles reach sexual maturity is unknown, but measurements of sexually active individuals have been recorded. Females reach reproductive maturity once they have achieved 55-60% of their total length (1.4-2.0 m snout-vent length), while males reach sexual maturity at around 2.4 m snout-vent length.",
+        "Hatchling size differs between southern and northern populations. Southern hatchlings range from 26-32 cm in length, about 5 cm longer than hatchlings from the northern population.",
+        "Like most crocodiles, New Guinea crocodiles exhibit parental care. Females construct nests from surface litter, soil, and plant debris near mixed swamp woodland-forest, providing shelter and food for hatchlings. These crocodiles do reuse nests, but it is not known if the same females return to the same specific nests. Females remain near the nest while eggs are incubating, although it is unknown if they defend their nests as aggressively as other species. It is assumed that hatchlings of this species use vocalization to stimulate one or both of the parents to excavate the nest, after which they guide the hatchlings to the water. Adults of both sexes typically defend their young, both from potential predators and other adults."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "polygynous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "iteroparous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "fertilization"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "male parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "female parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-weaning/fledging",
+          "qualificadores": [
+            "protecting male female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-independence",
+          "qualificadores": [
+            "protecting male female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "New Guinea crocodiles are assumed to produce one clutch of eggs per breeding season."
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "Most breeding occurs from September to December. Southern population breed in the wet season (December to March), while northern populations breed in the dry season (June to September)."
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "10 to 48"
+          ]
+        },
+        {
+          "titulo": "Average number of offspring",
+          "valores": [
+            "27"
+          ]
+        },
+        {
+          "titulo": "Range gestation period",
+          "valores": [
+            "83 to 91 days"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "There is little information available regarding the lifespan of this species. In general, mortality is greatest during the early life stages, with adults suffering little mortality outside of predation by humans. There is a record of this crocodile reaching 24.6 years of age in captivity."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Range lifespan Status: captivity",
+          "valores": [
+            "24.6 (high) years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "These crocodiles are semi-aquatic, with well-developed limbs that allow them to move easily through the water and over land. They thermoregulate by seeking shade, submerging in water, elevating their head above the substrate, and gaping their mouths. They are primarily nocturnal, tending to remain in covered, protected areas during the day, and are rarely found basking.",
+        "There is no reported information on the home range of the species. They are not known to defend specific territories, outside of nests while eggs are incubating."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "terricolous"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "nocturnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "sedentary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "solitary"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "While this species' methods of communication have not been specifically studied, it is likely that they employ similar communication methods to other crocodiles. In general, crocodiles communicate through vocalization, using sound extensively in their social behavior. Male crocodiles emit a variety of sounds during courtship and territorial displays. They also slap their heads and tail against the water as territorial displays. Hatchlings emit calls to stimulate adults to excavate nests, and juveniles may use distress calls to attract adult protection. Crocodiles also have musk glands beneath their throats and inside the cloaca, likely used for communication via scent. Their eyes, protected by a nictitating membrane, allow a wide field of binocular vision."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "chemical"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "chemical"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "New Guinea crocodiles are opportunistic feeders. Hatchlings feed on mosquitos, grasshoppers, water bugs, and other aquatic invertebrates, and small juveniles feed heavily on schools of small fish. Adults have been reported to eat insects, fish, frogs, turtles, water snakes and lizards, rails, grebes, and ducks."
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore",
+            "insectivore"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "birds"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "amphibians"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "other marine invertebrates"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "Adult New Guinea crocodiles have no predators other than humans; however, they are vulnerable to predation from a number of sources before they reach maturity. Eggs are at risk of predation from wild pigs, monitor lizards, and humans. Meanwhile, juveniles may suffer harassment from larger conspecifics and even cannibalism. Other predators of young crocodiles include accipitrid birds of prey and sharks."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "Wild boar ( Sus scrofa )",
+            "Monitor lizards ( Varanus sp.)",
+            "Birds (Family Accipitridae )"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "New Guinea crocodiles are considered apex predators and therefore are important in maintaining ecological balance. As juveniles, it is likely they help regulate insect populations and as adults, they help regulate populations of fishes, waterfowls, and amphibians. These crocodiles may serve as a host to a number of parasites. Animals in captivity are particularly susceptible to bacterial and parasitic infections."
+      ],
+      "keywords": [
+        {
+          "grupo": "Ecosystem Impact",
+          "keyword": "keystone species"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "There is a large industry for crocodile skin in Papua New Guinea and crocodile hunting is a major source of income in small villages."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "food"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "body parts are source of valuable material"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "There are no adverse effects of New Guinea crocodiles on humans."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "There are worldwide pressures on crocodiles from hunting and displacement by humans. Crocodile hunting is the only means of income for many villages in Papua New Guinea and the majority (75-95%) of the crocodiles being hunted are New Guinea crocodiles. While crocodiles in Papua New Guinea are plentiful and play an important role in the economy, increasing rates of crocodile harvesting could diminish population densities. There are many government regulations in place that help to protect this species of from overhunting."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Least Concern"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "No special status"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix II"
+          ]
+        },
+        {
+          "titulo": "State of Michigan List",
+          "valores": [
+            "No special status"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "termo": "Crocodylus_rhombifer",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/tanya_dewey/cubancroc/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Crocodylus"
+    },
+    {
+      "rank": "Species",
+      "nome": "Crocodylus rhombifer"
+    }
+  ],
+  "autor": "By Kristen Pettit",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "The Cuban Crocodile ( Crocodylus rhombifer ) has the smallest range of any crocodile. It can be found only in Cuba in the Zapata Swamp in the northwest, and in the Lanier Swamp on Isla de Juventud.(Britton 1995; Alderton 1991)."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "neotropical",
+          "qualificadores": [
+            "native"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "Cuban Crocodiles prefer fresh water marshes or swamps similar to those of the Everglades. They rarely swim in saltwater. (Britton 1995)."
+      ],
+      "keywords": [
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "Adult Cuban Crocodiles generally do not exceed 3.5 meters (10.5 feet) in length, with males being larger than females. 5 meter (15 foot) individuals have been found in the past, but are rare. The Cuban Crocodile has a short, broad head with a bony ridge located behind the eyes. Large scales from the dorsal shield extend onto the back of the neck. Scales on the legs are larger than usual and heavily keeled on the two rear legs. Coloration is darker on the top portion of the body, consisting of a pattern of black and yellow speckles. The belly of the Cuban Crocodile is pale with no distinctive markings. The tail is marked with black blotches and/or bands. Cuban Crocodiles have a total of 66-68 large teeth, especially adapted for crushing turtle shells. Feet with reduced webbing aid the Cuban Crocodile on land, enabling them to move with increased agility and power. A strong tail aids the Cuban Crocodile in both jumping and swimming. (Britton 1995; Alderton 1991; CITES 2000)."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "Little is known regarding the nesting behavior of the Cuban Crocodile. Depending upon conditions (such as the availability of nesting materials) Cuban Crocodiles either dig hole nests or construct hole nests. Breeding season generally begins in May and lasts for three to four months. The amount of eggs produced depends upon the size and age of the mother. 30-40 eggs are typically produced, although as many as 60 are possible. A large number of eggs are produced to compensate for the fact that as many as 99% of hatchlings do not survive. This is due to a variety of factors, primarily predation, on both eggs and hatchling crocodiles by various mammals, reptiles,and birds. Cannibalism of young by more mature Cuban Crocodiles has also been reported. The eggs are approximately 5 cm (2 inches)-7.6 cm (3 inches) in length and weigh an average of 112 gms (0.25 lbs). The eggs typically hatch 58-70 days after they are laid. Sex of the hatchlings is determined by the temperature of the nest. Males occur only when internal nest temperatures are between 30-32 degrees Celcius, while females are produced in nests that are above or below these temperatures. Cuban Crocodiles often interbreed with American Crocodiles and Siamese Crocodiles (in captivity). (Benyas 1992; Alderton 1991; Britton 1995; Encyclopedia Britannica 1992; Birchard and Marcellini 1996)."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Average lifespan Status: captivity",
+          "valores": [
+            "12.8 years Max Planck Institute for Demographic Research"
+          ]
+        },
+        {
+          "titulo": "Average lifespan Status: captivity",
+          "valores": [
+            "18.3 years Max Planck Institute for Demographic Research"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "Cuban Crocodiles are strong swimmers and are also adept at walking and jumping. This makes them equally at home in water or on land. Temperature control is important since they can not generate heat metabolically. They soak up heat from the sun or warm water; generally in the morning, when they are cold and groggy, or after a meal, because the heat raises their metabolisms. They generally cooperate when hunting or feeding, but still relate to each other according to a hierarchy of dominance based on gender, size and temperment.(Benyas 1992; Britton 1995; AZA 1998)."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "Juveniles of the species tend to feed on arthropods and small fish. Adult Cuban Crocodiles eat mainly fish,turtles and small mammals. Fossil records suggest that they once fed on now-extinct giant ground sloths, which may have led to the evolution of their blunt rear teeth, now used for crushing turtle shells. (Alderton 1991; Britton 1995)."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "Skin is used for purses, boots, wallets, briefcases and curios. Meat is sold as a delicacy. (Ross 1989)."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "unknown"
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "The Cuban Crocodiles main threat is humans, who have hunted the crocodile extensively and have largely encroached upon their habitats. They are also threatened by competition for food and land with Caiman in the Lanier Swamps. Today, 3000-6000 Cuban Crocodiles are estimated in the wild. Because much information on the ecology and natural history of the Cuban Crocodile is still unknown, much work needs to be done to increase and protect the remaining wild population. Cuban Crocodiles are well represented in captivity in the U.S., and are continually being studied and bred in an effort to avoid their extinction. (Britton 1995; Alderton 1991)."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Critically Endangered More information"
+          ]
+        },
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Critically Endangered More information"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix I"
+          ]
+        }
+      ]
+    }
+  ]
+}

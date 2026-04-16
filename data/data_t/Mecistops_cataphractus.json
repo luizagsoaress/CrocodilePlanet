@@ -1,0 +1,484 @@
+{
+  "termo": "Mecistops_cataphractus",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/jerry_gingerich/26slendersnoutedcroc-2alt/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Mecistops"
+    },
+    {
+      "rank": "Species",
+      "nome": "Mecistops cataphractus"
+    }
+  ],
+  "autor": "By Joel Lavinder and Joshua Pennington",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "Slender-snouted crocodiles are native to central Africa, from as far west as Senegal, to Tanzania in the east, as far north as Chad, Mali, and Mauritania, and as far south as Zambia and Angola. The Saint Paul, Mafa, and Saint John Rivers are all Liberian rivers in which this species occurs. Slender-snouted crocodiles have also been reported in areas of Cameroon and Gabon."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "ethiopian",
+          "qualificadores": [
+            "native"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "Slender-snouted crocodiles are primarily found in tropical rainforests along the shores of shallow rivers and larger bodies of water, but also in lightly covered savanna woodlands. They are most frequently found in freshwater environments and occasionally in brackish waters of coastal lagoons. When these crocodiles leave the water they tend to stay in sheltered or protected areas to avoid predation. In the water they usually swim just below the surface."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "tropical"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "terrestrial"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Terrestrial Biomes",
+          "keyword": "rainforest"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "brackish water"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "swamp"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "Slender-snouted crocodiles are small to medium-sized crocodilians, with a maximum recorded length of approximately 4 meters. Sexual dimorphism is present (as in all crocodilian species), with males being larger than females of the same age class. As the common name suggests, this species has a long, slender snout. Protective scales cover the skin, some of which are reinforced by bony plates to provide extra support. The head is equipped with nostrils that sit high on the tip of the snout and eyes that are arranged facing forward at the top of the head.",
+        "Slender-snouted crocodiles can be distinguished from other crocodile species by their extremely slender snout, which lacks any bony ridges, as well as their dark, olive-colored back and bright yellow-colored ventral surface, which also shows several dark patches."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range length",
+          "valores": [
+            "3 to 4 m",
+            "9.84 to 13.12 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "All crocodilian species lay eggs, with the temperature of nesting conditions determining the sex of hatchlings. Young crocodilian hatchlings resemble mature adults, except smaller. They are fully capable of feeding and swimming from the moment that they hatch. Slender-snouted crocodiles are considered to be sexually mature when they reach 2.0 to 2.5 meters in length."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        },
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "indeterminate growth"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "Little is known about the specific courtship and mating systems of slender-snouted crocodiles. In general, crocodilians engage in mating rituals that include sex-specific interactions. Females approach males in the water and begin the courtship ritual. During this courtship, crocodilians perform several activities involving swimming around each other and bodily contact, and the female may even briefly swim away to encourage the male to chase her, before continuing to circle. Following these ritualistic behaviors, the male places his tail under the female's body for stability in shallow waters and the pair then begins copulation. Crocodilians have been observed copulating on their sides, either with the male on top of the female, or with the female on top of the male.",
+        "Slender-snouted crocodiles typically reach sexual maturity at 10 to 15 years. Reproduction generally takes place at the start of the rainy season. The entire process begins in January or February and lasts until July. Oogenesis in females and spermatogenesis in males begins in January and February. Copulation generally occurs soon after. After copulation, the embryo and its surrounding eggshell begin to develop. Two to three months later (around April), egg-laying occurs.",
+        "Nests are made by the female, primarily using her hind legs to construct the nest of dead vegetation and mud. They are typically 50 to 80 cm high, 130 to 220 cm long, and 120 to 200 cm wide. Nests house incubating eggs for 90 to 100 days. Little information is available on the average number of eggs in a clutch, although one study found clutch sizes of 8, 17, and 22 eggs. On average, eggs measure approximately 8 cm long and 5 cm wide. Among species in the genus Crocodylus , slender-snouted crocodiles produce the lowest average number of eggs per clutch, but also exhibit the largest average egg size.",
+        "During incubation, mothers try to keep egg temperatures between 27.4ºC and 34ºC by keeping the eggs in the nest. The nest is kept moist by rainfall and humidity, helping to insulate the nest and keeping internal temperatures far more stable than temperatures outside the nest. Newly emerged hatchlings measure 28 to 35 cm long. The time for hatchlings to reach independence is unknown, but they have been found near the nest for as long as two weeks after hatching.",
+        "After a nest has been made and a clutch has been laid, crocodilian mothers guard their nests regularly throughout the incubation period. Soon after the offspring hatch they begin to make squeaking noises, triggering the female to uncover the nest. If some of the hatchlings show no sign of emerging, the mothers will carefully place these eggs in their mouth and crack them. The mother then scoops the hatchlings into her jaws and carries them to the water. Newborns are defended and cared for by both parents for some time after this relocation occurs."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "polygynous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "male parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "female parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-weaning/fledging",
+          "qualificadores": [
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-independence",
+          "qualificadores": [
+            "protecting male female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "Slender-snouted crocodiles reproduce once yearly in the rainy season"
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "January-July"
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "8 to 22"
+          ]
+        },
+        {
+          "titulo": "Range gestation period",
+          "valores": [
+            "60 to 90 days"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (female)",
+          "valores": [
+            "10 to 15 years"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (male)",
+          "valores": [
+            "10 to 15 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "No reliable information is available regarding the average life span of wild slender-snouted crocodiles. Captive individuals have been documented to live for at least 38 years."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Range lifespan Status: captivity",
+          "valores": [
+            "32 to 38 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "Although they move somewhat awkwardly outside of the water, due to their limbs being short relative to the size of the rest of their body, slender-snouted crocodiles have several different locomotory modes on land. Mainly, they belly crawl through mud or on the banks of a river. However, they can also high walk by standing straight up on all four legs to move around on rougher, rockier terrain. While swimming, they move in a very graceful serpentine motion through the water. Power for forward propulsion is provided by the tail, with the limbs providing very little, if any, aid in swimming.",
+        "The head of crocodilians is well-suited for their sit-and-wait predatory life style, with nostrils that sit high on the tip of the snout and eyes that face forward at the top of their head. This allows them to be able to stalk their prey while the rest of their body is submerged under water. When hunting animals that are taking a drink of water from the banks of the river, they will quietly wait for an opportunity to lunge from the water and strike.",
+        "Male crocodilians do not tolerate other males and will only live near females during mating seasons, passing from female to female within their territory. Female crocodilians of various species have shown evidence that the nests of some species may be shared between multiple females. It’s believed that these species share nests to allow better deterrence of predators.",
+        "Although reliable information regarding specific sizes of home ranges and territories is sparse for crocodilians, all species, including slender-snouted crocodiles, display dominance hierarchies between males. Male crocodilians are very territorial and dominant males will not tolerate intruders in their territory, which often leads to a battle between the dominant crocodile and the intruder. Dominant males will breed with all of the females within their territory."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "nocturnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "sedentary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "territorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "dominance hierarchies"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "Little research has been conducted on communication in slender-snouted crocodiles. However, most crocodile species show common communication methods. Hearing is very well-developed in crocodilians and is more sensitive than in other reptiles, with newly hatched young communicating with their mother through high-pitched squeaks. Crocodilians also vocalize during aggressive interactions and while attempting to attract mates.",
+        "Vision plays an integral role in crocodilian communication, with males showing their dominance to intruders using different rituals, including raising their bodies out of the water to try to appear larger to intimidate their intruders. During mating season, crocodilian species perform visual displays to attract potential mates.",
+        "When above the surface of the water, vision is an important pathway for perception of a crocodilian's environment. It's assumed that crocodilians can see in color because their eyes have both rods and cones. Their eyes also contain a tapetum lucidum, a layer of guanine-rich retinal cells that amplify incoming light and greatly improve night vision. However, when hunting underwater, a semi-transparent third eyelid closes over the eye, likely limiting vision to light/dark differentiation. Touch receptors and the ears are likely to be the primary sense organs used while crocodilians are underwater."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Other Communication Modes",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "vibrations"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "Slender-snouted crocodiles have a predatory diet which, when young, consists mainly of fish and small crustaceans. At larger sizes they feed on mammals that drink from the rivers and lakes where the crocodiles live, such as water chevrotains ( Hyemoschus aquaticus ). The placement of the eyes and nostrils atop the head and snout, respectively, allows slender-snouted crocodiles (and all other crocodilians) to lie in wait at the edge of the water while almost completely submerged, striking when the prey animal dips its head to drink. Crocodilians have an extremely powerful bite force and their mouths are equipped with many sharp teeth that are designed for grabbing and hanging on to their prey. They also continuously grow new teeth to replace any that are lost through fighting or feeding.",
+        "Crocodilians do not secrete chitinases, so any chitinous or keratinous substances such as hair or mollusk shells accumulate in the gut and are most likely ejected through the mouth (which has been observed many times in captive individuals). The stomachs of slender-snouted crocodiles and other crocodilian species often contain gastroliths (rocks held in the digestive tract) of various sizes. Although the purpose of these stones has yet to be confirmed, it appears likely that they serve to grind and break down food in the digestive tract, as is the case in other groups (herbivorous birds, seals, sea lions) where they have been found."
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mammals"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "amphibians"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "aquatic crustaceans"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "Predation on crocodilians occurs mainly at the egg or hatchling stage. Various animals feed on the eggs of slender-snouted crocodiles, including otters ( Lutra maculicollis ), leopards ( Panthera pardus ), and various bird and rodent species. Recent hatchlings face many of the same predators, as well as potential cannibalism by larger conspecifics. The large size and heavy scales of adults likely protects them from predation by other species, with the exception of humans, who hunt slender-snouted crocodiles for their skin and meat."
+      ],
+      "keywords": [
+        {
+          "grupo": "Anti-predator Adaptations",
+          "keyword": "cryptic"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "spotted necked otters ( Lutra maculicollis )",
+            "leopards ( Panthera pardus )",
+            "slender-snouted crocodiles ( Crocodylus cataphractus )",
+            "humans ( Homo sapiens )"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "Slender-snouted crocodiles are predators of many aquatic species (particularly fishes), as well as some terrestrial mammals. Young individuals and eggs serve as prey to fish, birds, mammals, and larger crocodiles."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "Slender-snouted crocodiles provide two major economic benefits. Their skin is very valuable due to its durability and coloring and is often used to make various clothing items and accessories. The meat of slender-snouted crocodiles also provides a means of sustenance in many areas."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "food"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "body parts are source of valuable material"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "As with all crocodilian species, adult slender-snouted crocodiles are capable of severely injuring or killing humans."
+      ],
+      "keywords": [
+        {
+          "grupo": "Negative Impacts",
+          "keyword": "injures humans",
+          "qualificadores": [
+            "bites or stings"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "Populations of slender-snouted crocodiles appear to be in a slow decline, mainly due to habitat loss caused by humans. However, there is not enough information on the species to know whether to place it within the endangered, vulnerable or rare category of the IUCN redlist. Some research in the early 1990’s suggested that slender-snouted crocodiles were severely depleted in West Africa, while a separate study in 2003 indicated that they are quite abundant in some parts of Gabon."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Data Deficient"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "No special status"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix I"
+          ]
+        },
+        {
+          "titulo": "State of Michigan List",
+          "valores": [
+            "No special status"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Other Comments",
+      "paragrafos": [
+        "A recent molecular phylogenetic analysis suggested that slender-snouted crocodiles constitute a distinct genus, for which the authors proposed to use the previously published name Mecistops . This change has not yet been adopted by the International Code for Zoological Nomenclature (ICZN), and most authors continue to use the genus name Crocodylus when referring to this species."
+      ],
+      "keywords": [],
+      "dados": []
+    }
+  ]
+}

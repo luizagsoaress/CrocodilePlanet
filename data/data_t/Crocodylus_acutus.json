@@ -1,0 +1,538 @@
+{
+  "termo": "Crocodylus_acutus",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/jerry_gingerich/31americancroc-8alt/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Crocodylus"
+    },
+    {
+      "rank": "Species",
+      "nome": "Crocodylus acutus"
+    }
+  ],
+  "autor": "By Jake Fishman and Kristin MacKinnon",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "American crocodiles live along both the Atlantic and Pacific coasts, from Central America through South America and the Caribbean Islands. They can also be found along the southeastern coast of Florida. Lake Worth and Cape Sable are the most northern limits of the species. They are more commonly found in the lowlands of Florida, and salt-water marshes throughout Central and South America."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "nearctic",
+          "qualificadores": [
+            "native"
+          ]
+        },
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "neotropical",
+          "qualificadores": [
+            "native"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "The habitat of American crocodiles includes a broad range of aquatic environments. They inhabit freshwater, including rivers, lakes and reservoirs, and can also be found in brackish environments, such as example estuaries and swamps. There is also a population in a unique hyper-saline lake in the Dominican Republic. Another unlikely environment where American crocodiles are found is along brackish canals bordering a Florida power plant. American crocodiles create complex burrow systems to provide them an alternative shelter when they are vulnerable to low water levels. These burrows are used as shelter from cold weather, as hiding places, and as a spot to rest. Crocodiles may make the burrow large enough for movement or they may be as shallow as only two feet below the ground. The entrance to the burrow is built at least partially submerged, if not fully submerged underwater. American crocodiles choose an area based on the reliability of a food source. As long as there is a sustainable amount of food, they do not leave the area, with the exception of mating season."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "tropical"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "coastal"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "brackish water"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "marsh"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "estuarine"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "American crocodiles are moderate sized crocodiles, although some individuals can grow longer than 4 long. There are unconfirmed reports of individuals 7 m long. Males tend to be larger than females. Adults have an olive-brown coloration, whereas younger crocodiles are lighter tan color. They have a narrow head and a long snout (which distinguishes them from alligators ). Their sharp, jagged teeth interlock with each other. They have 28 to 32 teeth in their lower jaw and 30 to 40 in the upper jaw. They also have a protective eyelid that allows them to see underwater and the design of their iris gives them good night vision. American crocodiles are distinctive from other crocodile species in their reduced amount of scaly armor. Their tail is extremely long and powerful, and is used for swimming."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "heterothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range mass",
+          "valores": [
+            "907.2 (high) kg",
+            "1998.24 (high) lb"
+          ]
+        },
+        {
+          "titulo": "Average mass",
+          "valores": [
+            "220-450 kg",
+            "lb"
+          ]
+        },
+        {
+          "titulo": "Range length",
+          "valores": [
+            "7 (high) m",
+            "22.97 (high) ft"
+          ]
+        },
+        {
+          "titulo": "Average length",
+          "valores": [
+            "3.5 m",
+            "11.48 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "Female American crocodiles incubate their eggs to keep them warm. The sex of the offspring is determined by the temperature at which the eggs are incubated. High temperatures of 88 to 91 degrees Fahrenheit produce male offspring, while anything lower than 88 degrees results in females. However, the temperature must remain above 82 degrees in order for the eggs to hatch. After the young hatch, they rely on the yolk of the egg for nourishment for as long as two weeks. As they age the number of potential predators decreases, but newly hatched and young American crocodiles are particularly vulnerable and therefore must hide. The food supply of the yolk keeps them nourished until they are more competent and secure. As they mature and grow, young American crocodiles start to hunt insects on land, much like the foraging style of other lizards."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "Courtship takes place in January and February, when males attract females to mate. Courting can last as long as two months. During mating season American crocodiles display territoriality by males engaging each other in competition for access to females. Males roar loudly, raising their heads and opening their mouths, displaying their impressive teeth as part of the mechanism to attract mates. Females respond to male roars with roars of their own.",
+        "American crocodiles breed seasonally between April and May. Female American crocodiles lay 30 to 60 eggs in a hole or a mount that take approximately 9 to 10 weeks to hatch. Eggs are kept warm through the generation of heat from rotting vegetation placed on the eggs. Females guard nests throughout that period. Sexual maturity in American crocodiles occurs at a length of 1.8 to 2.4 meters, or between 8 and 10 years old.",
+        "Females build a nest prior to mating. The nest is constructed in an open area, usually above the high water mark. Females dig nests up to 1.5 m deep and up to 1.8 m in diameter. Once the eggs are laid, usually between 30 and 60, the nest is covered with dirt to incubate and they are not uncovered until they hatch. Although the eggs are placed close together, they are separated from each other to prevent them from breaking. When hatching approaches, the female increases the frequency of her visits to the nest site. While the eggs are hatching, the mother displays her protective nature through aggression. The female will rest her head above the nest, listening for noise from the young that cue her to uncover the nest in preparation for their hatching. Once uncovered, the mother aids the hatchlings in climbing out of the eggs, and later escorts the young to the water when they are ready. Once the young are taken from the hatching site they disperse quickly and are subsequently on their own."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "polygynous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "iteroparous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-fertilization",
+          "qualificadores": [
+            "provisioning",
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "provisioning female",
+            "protecting female"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-weaning/fledging",
+          "qualificadores": [
+            "protecting female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "American crocodiles breed once yearly."
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "Egg-laying occurs during April or May."
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "30 to 60"
+          ]
+        },
+        {
+          "titulo": "Range gestation period",
+          "valores": [
+            "2 to 3 months"
+          ]
+        },
+        {
+          "titulo": "Range time to independence",
+          "valores": [
+            "2 to 14 days"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (female)",
+          "valores": [
+            "8 to 10 years"
+          ]
+        },
+        {
+          "titulo": "Range age at sexual or reproductive maturity (male)",
+          "valores": [
+            "8 to 10 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "American crocodiles have the potential to live as long as 100 years, however their average life expectancy ranges from 60 to 70 years. There is a high mortality rate of offspring. Only 1 in 4 reach the age of 4. This is due to their vulnerability at their hatching size. Young American crocodiles have not yet developed the size and strength necessary to protect themselves from predators. Their vulnerable status along with the lack of parental care puts the young at risk. Also, if nests are built below the water line, flooding can result in mass death of the eggs. In addition, the eggs themselves are at risk to thieves such as raccoons."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Range lifespan Status: wild",
+          "valores": [
+            "100 (high) years"
+          ]
+        },
+        {
+          "titulo": "Average lifespan Status: wild",
+          "valores": [
+            "60-70 years"
+          ]
+        },
+        {
+          "titulo": "Average lifespan Status: captivity",
+          "valores": [
+            "45 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "Most of the time American crocodiles are solitary creatures. In their wild habitat, they prefer to be alone, retreating from most disturbances. However, if they feel threatened, individuals may become quite aggressive. When social interactions do occur, they often take place around dawn before their body temperatures have warmed. During the dry season they become lethargic, burying themselves in the mud and neglecting to eat. Like alligators , American crocodiles bask in the sun, open-mouthed, a behavior called \"gaping.\" This regulates their body temperature. This behavior occurs only on sunny days and acts as a cooling method to help maintain their comfortable 77 degree Fahrenheit body temperature. Also, this basking behavior aids in increasing their metabolic rate; in cold temperature, their digestion tends to be slower, costing extra energy, basking in the sun makes digestion more efficient. Most of their behavior and activity occurs at night, they are inactive during the daytime hours. During the evening, they spend a lot of time submerged in water since the water cools slowly, maintaining the heat for a prolonged period of time.",
+        "American crocodiles have home ranges that are split between land and water. Sizes are not reported."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "nocturnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "sedentary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "solitary"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "American crocodiles communicate through vocalizations. Roaring acts to defend territory and attract mates. Territorial communication is also displayed through slapping the water with the head and tail. Infrasonic sound is also used which creates ripples on the water's surface. This infrasonic rumbling is used during the mating season to court potential mates. Young American crocodiles communicate to the mother when hatching time approaches. Newly hatched young emit distress calls eliciting protective measures from the mother. The position of the body is also used to indicate dominance or submission. Dominant males swim along the surface of the water, exposing their entire body, while females and submissive males only expose their head or snout while swimming. Tail-thrashing is also used in aggressive behaviors and interactions as a visual cue. Finally, chemosensory cues are used in communication, but have been poorly documented."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "chemical"
+        },
+        {
+          "grupo": "Other Communication Modes",
+          "keyword": "pheromones"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "chemical"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "American crocodiles are carnivorous, feeding mostly on fish, frogs, turtles and the occasional bird or small mammal. Juvenile individuals eat more aquatic invertebrates and small fish, while recent hatchlings hunt insects on land. A full digestive cycle from swallowing to excretion takes approximately 72 hours. During hunting, prey is grabbed with their powerful jaws, swallowing it whole. American crocodiles also ingest small stones to aid in grinding up their food."
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore",
+            "insectivore",
+            "eats non-insect arthropods",
+            "scavenger"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "birds"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mammals"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "amphibians"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "carrion"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "terrestrial non-insect arthropods"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mollusks"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "aquatic crustaceans"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "American crocodiles are only vulnerable as prey to other predators when they are young. Until they mature to a larger size, the young are vulnerable to raccoons, certain larger fish and wild cats. In order to protect themselves, they attempt to hide and conceal themselves with their surroundings. Later in life their crypsis is useful to prevent detection by prey."
+      ],
+      "keywords": [
+        {
+          "grupo": "Anti-predator Adaptations",
+          "keyword": "cryptic"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "racoons ( Procyon lotor )",
+            "cats ( Felidae )",
+            "large fish ( Actinopterygii )"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "American crocodiles are top predators in aquatic ecosystems they inhabit. Their waste products and uneaten prey also contribute to other animals in the ecosystem."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "American crocodiles have no direct economic importance for humans, however, similar species such as Alligator mississippiensis attract tourists to areas such as the Florida Everglades. In some areas they may be hunted for food or leather."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "food"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "body parts are source of valuable material"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "ecotourism"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "American crocodiles have been known on the rare occasion to attack and kill or injure humans and domestic animals."
+      ],
+      "keywords": [
+        {
+          "grupo": "Negative Impacts",
+          "keyword": "injures humans",
+          "qualificadores": [
+            "bites or stings"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "American crocodiles are listed as endangered under the United States Endangered Species Act. In addition, American crocodiles are protected under the Convention on International Trade in Endangered Species internationally, which prohibits commercial trade of these animals. In the past, American crocodiles were subject to poaching for their hides, but now the main threat to their existence is loss of habitat due to the invasion of human development and illegal killing."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Vulnerable More information"
+          ]
+        },
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Vulnerable More information"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "Endangered"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix I"
+          ]
+        }
+      ]
+    }
+  ]
+}

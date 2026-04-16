@@ -1,0 +1,533 @@
+{
+  "termo": "Tomistoma_schlegelii",
+  "imagens": [
+    "https://animaldiversity.org/collections/contributors/jerry_gingerich/56falsegharial-5alt/medium.jpg",
+    "https://animaldiversity.org/static/images/worldmap.2001.jpg"
+  ],
+  "classificacao": [
+    {
+      "rank": "Kingdom",
+      "nome": "Animalia"
+    },
+    {
+      "rank": "Phylum",
+      "nome": "Chordata"
+    },
+    {
+      "rank": "Subphylum",
+      "nome": "Vertebrata"
+    },
+    {
+      "rank": "Class",
+      "nome": "Reptilia"
+    },
+    {
+      "rank": "Order",
+      "nome": "Crocodylia"
+    },
+    {
+      "rank": "Family",
+      "nome": "Crocodylidae"
+    },
+    {
+      "rank": "Genus",
+      "nome": "Tomistoma"
+    },
+    {
+      "rank": "Species",
+      "nome": "Tomistoma schlegelii"
+    }
+  ],
+  "autor": "By Katie Foster",
+  "secoes": [
+    {
+      "titulo": "Geographic Range",
+      "paragrafos": [
+        "False gharials are freshwater crocodiles that are found throughout Indonesia (including Kalimantan, eastern Sumatra, western Java, and western Borneo), parts of Malaysia (including Peninsular Malaysia and Sarawak), and Brunei. There have been unconfirmed reports of false gharials in Vietnam and Sulawesi, Indonesia. They are assumed to be extirpated in southern Thailand, where they have not been seen since the 1970s. False gharial populations are isolated and occur in low densities throughout their range. The largest known populations are in Sumatra and Kalimantan, with smaller established populations in Malaysia. The highest density population of false gharials is in Tanjung Puting National Park in Kalimantan."
+      ],
+      "keywords": [
+        {
+          "grupo": "Biogeographic Regions",
+          "keyword": "oriental",
+          "qualificadores": [
+            "native"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Habitat",
+      "paragrafos": [
+        "False gharials are found in a variety of habitats throughout their range, including lowland freshwater swamp forests, flooded forests, peat swamps, lakes, and blackwater streams and rivers. They are also found on the fringes of rainforests near slow-moving rivers. Their preferred habitats are peat swamp areas with low elevation and acidic, slow-moving muddy water; they are also found in secondary forest habitat, characterized by more defined river channels and banks, higher pH and elevation, and a lack of peat mounds. This species needs terrestrial areas for basking and nesting."
+      ],
+      "keywords": [
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "tropical"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "terrestrial"
+        },
+        {
+          "grupo": "Habitat Regions",
+          "keyword": "freshwater"
+        },
+        {
+          "grupo": "Terrestrial Biomes",
+          "keyword": "forest"
+        },
+        {
+          "grupo": "Terrestrial Biomes",
+          "keyword": "rainforest"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "lakes and ponds"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "rivers and streams"
+        },
+        {
+          "grupo": "Aquatic Biomes",
+          "keyword": "temporary pools"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "marsh"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "swamp"
+        },
+        {
+          "grupo": "Wetlands",
+          "keyword": "bog"
+        },
+        {
+          "grupo": "Other Habitat Features",
+          "keyword": "riparian"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range elevation",
+          "valores": [
+            "0 to 20 m",
+            "0.00 to 65.62 ft"
+          ]
+        },
+        {
+          "titulo": "Range depth",
+          "valores": [
+            "0.30 to 1.10 m",
+            "0.98 to 3.61 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Physical Description",
+      "paragrafos": [
+        "False gharials are large crocodilians characterized by a long, narrow snout snout filled with 76-84 sharp pointed teeth, similar to that of gharials ( Gavialis gangeticus ), from which false gharials get their common name. False gharials have a streamlined body and muscular tail, eyes and nostrils on top of the head, and a palatal valve that prevents water from entering the throat while underwater. They are known to grow to 4-5 m in length and may grow even larger. There are records of captive adults weighing from 93-201 kg. Both adults and juveniles have dark, sometimes chocolate brown coloration, with black banding on the tail and body and dark patches on the jaws. The belly is cream-colored or white. Males are longer and heavier than females."
+      ],
+      "keywords": [
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "ectothermic"
+        },
+        {
+          "grupo": "Other Physical Features",
+          "keyword": "bilateral symmetry"
+        },
+        {
+          "grupo": "Sexual Dimorphism",
+          "keyword": "male larger"
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Range mass",
+          "valores": [
+            "93 to 210 kg",
+            "204.85 to 462.56 lb"
+          ]
+        },
+        {
+          "titulo": "Range length",
+          "valores": [
+            "4 to 5 m",
+            "13.12 to 16.40 ft"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Development",
+      "paragrafos": [
+        "False gharial eggs have a soft inner membrane and harder, calcified shell. Crocodilian sex is determined by temperature rather than genetics. Incubation lasts approximately 90 days and young resemble small adults upon hatching. Hatchlings are equipped with an “egg tooth”, a pointed structure on the end of the snout that allows the hatchling to slice through the egg shell; this recedes a few weeks after hatching."
+      ],
+      "keywords": [
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "temperature sex determination"
+        },
+        {
+          "grupo": "Development - Life Cycle",
+          "keyword": "indeterminate growth"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Reproduction",
+      "paragrafos": [
+        "Very little is known about the natural mating behaviors of false gharials; most details are from captive breeding programs, with a few acocunts from the wild. Courtship behavior and nesting appear to take place during the rainy season in both cases. Males approach females in the water, swimming around them. In some cases, this is accompanied by both animals hitting each other with their tails, in others copulation proceeds immediately. The male mounts the female, wrapping his tail around and under hers. Copulation occurrs once a day for several days to a week, and is accompanied by a strong odor. One captive breeding program in Malaysia had success housing a group of 3 males and 1 female. The female chose the largest male and appeared to stay near him during the courting period. When 2 females were kept in the same enclosure with the males, no mating occurred and it is theorized that females living in close proximity may suppress breeding in one another.",
+        "False gharials are mound-nesting crocodilians that lay very large eggs (records up to 9.5 cm long and 6.2 cm wide), with a total mass approximately double that of any other species (eggs may weigh up to 155 gm each). Mounds are usually constructed on land at the shady base of a tree near water, using sand and vegetation including peat, twigs, tree seeds, and dried leaves. Females have been observed beginning nest building a month or more after copulation and laying a clutch of 20-60 eggs 1-2 weeks after beginning to nest. After eggs are laid, more vegetation is added to the top of the nest by the female. Mounds typically measure 45-60 cm high and 90-110 cm in diameter. Eggs are laid just above ground level and the temperature within the nest fluctuates depending on the environment and rainfall (records in captivity of 26°C-32°C). Eggs hatch after 90-100 days. Captive breeding initiatives have shown that abundant vegetation improves the chances of breeding because it provides more cover and nesting material for the female. Both sexes reach sexual maturity at around 20 years of age (females measuring 2.5-3 m in length).",
+        "Males exhibit no parental investment beyond fertilization. Females have occasionally been observed sitting on top of nest mounds or defending them by stomping the ground, but more often flee the nest if approached. There is evidence that females may help to excavate nests before or during hatching. but they have not been observed helping hatchlings to the water as some crocodilians do. No parental investment beyond this has been observed."
+      ],
+      "keywords": [
+        {
+          "grupo": "Mating System",
+          "keyword": "monogamous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "iteroparous"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "seasonal breeding"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "gonochoric/gonochoristic/dioecious (sexes separate)"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "sexual"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "fertilization"
+        },
+        {
+          "grupo": "Key Reproductive Features",
+          "keyword": "oviparous"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "female parental care"
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-fertilization",
+          "qualificadores": [
+            "provisioning"
+          ]
+        },
+        {
+          "grupo": "Parental Investment",
+          "keyword": "pre-hatching/birth",
+          "qualificadores": [
+            "protecting female"
+          ]
+        }
+      ],
+      "dados": [
+        {
+          "titulo": "Breeding interval",
+          "valores": [
+            "False gharials breed twice yearly."
+          ]
+        },
+        {
+          "titulo": "Breeding season",
+          "valores": [
+            "False gharial breeding occurs during the wet seasons: November-February and April-June."
+          ]
+        },
+        {
+          "titulo": "Range number of offspring",
+          "valores": [
+            "20 to 60"
+          ]
+        },
+        {
+          "titulo": "Range gestation period",
+          "valores": [
+            "90 to 115 days"
+          ]
+        },
+        {
+          "titulo": "Average age at sexual or reproductive maturity (female)",
+          "valores": [
+            "20 years"
+          ]
+        },
+        {
+          "titulo": "Average age at sexual or reproductive maturity (male)",
+          "valores": [
+            "20 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Lifespan/Longevity",
+      "paragrafos": [
+        "False gharials are long-lived animals with an estimated lifespan in the wild of 60 to 80 years, similar to that of other crocodilians. Reports show that captive specimens have a shorter lifespan."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Typical lifespan Status: wild",
+          "valores": [
+            "60 to 80 years"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Behavior",
+      "paragrafos": [
+        "False gharials spend most of their time submerged in shallow wallows or mud-holes, with only their eyes and nostrils visible. Crocodilians are capable of staying underwater for long periods of time. They usually submerge for 10-15 minutes, but can stay submerged for as long as 2 hours to avoid a perceived threat. This is accomplished by slowing down their metabolism and reducing oxygen consumption. Basking behavior is likely used to aid in thermoregulation, though it is not often observed. It has been suggested that these animals may occasionally occupy burrows.",
+        "Home range size and territorial behaviors are not known in the wild. In captivity, multiple males and females can be housed in a single enclosure with no apparent aggression."
+      ],
+      "keywords": [
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "terricolous"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "natatorial"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "diurnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "nocturnal"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "crepuscular"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "motile"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "sedentary"
+        },
+        {
+          "grupo": "Key Behaviors",
+          "keyword": "solitary"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Communication and Perception",
+      "paragrafos": [
+        "Communication among false gharials has not been observed in the wild. From observed mating behaviors, it can be assumed that they communicate visually, tactilely and through olfaction. Although most crocodilians use a variety of calls to communicate with their own species and to other animals, these have not been recorded for false gharials and, in fact, their mating has been observed to be silent, rather than accompanied by calls. All crocodilians possess integumentary sense organs located in the skin and covering much of the animal’s body including the body, tail, cloaca and inner surfaces of the legs, as well as on the head and jaws. These are likely used to detect changes in pressure caused by touch or the movement of prey in water; this sense is likely used for hunting in murky water."
+      ],
+      "keywords": [
+        {
+          "grupo": "Communication Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Communication Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Other Communication Modes",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "visual"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "tactile"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "acoustic"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "vibrations"
+        },
+        {
+          "grupo": "Perception Channels",
+          "keyword": "chemical"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Food Habits",
+      "paragrafos": [
+        "False gharials are opportunistic carnivores. They have been reported to grab monkeys (Crab-eating macaques ( Macaca fascicularis ) and other Macaca sp.) from river banks, submerging and drowning their prey or beating it against the bank. Other prey items include wild pigs, mouse deer, dogs, otters, fish, birds, turtles, snakes, monitor lizards, and aquatic and terrestrial invertebrates."
+      ],
+      "keywords": [
+        {
+          "grupo": "Primary Diet",
+          "keyword": "carnivore",
+          "qualificadores": [
+            "eats terrestrial vertebrates",
+            "piscivore"
+          ]
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "birds"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "mammals"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "reptiles"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "fish"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "insects"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "terrestrial non-insect arthropods"
+        },
+        {
+          "grupo": "Animal Foods",
+          "keyword": "aquatic crustaceans"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Predation",
+      "paragrafos": [
+        "Adult false gharials are usually safe from predators due to their large size. Eggs and hatchlings preyed upon by Wild pigs ( Sus scrofa ) and larger reptiles, such as monitor lizards. Eggs may be collected and consumed by humans as well. In captivity, hatchlings have been killed by termites and ants before emerging from the nest mound."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "Known Predators",
+          "valores": [
+            "Termites",
+            "Ants",
+            "Humans",
+            "Reptiles",
+            "Wild pigs ( Sus scrofa )",
+            "Monitor lizards ( Varanus sp.)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ecosystem Roles",
+      "paragrafos": [
+        "The role of false gharials in their ecosystem is not completely understood due to a lack of study in the wild. They are large predators, preying on a variety of animals and keeping their populations in check. Their distribution overlaps with that of Siamese crocodiles ( Crocodylus siamensis ) and saltwater crocodiles ( Crocodylus porosus ), and it is not known how much competition for resources there is amongst these species."
+      ],
+      "keywords": [],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Positive",
+      "paragrafos": [
+        "False gharials were once hunted for their skins, but their skins are not currently considered commercially valuable. In the Mesangat area, their eggs are collected for use in traditional medicine. There is a good deal of research being done to learn more about the roles these animals play in their environments, as well as to determine whether they should be placed in the family Crocodylidae or the family Gavialidae."
+      ],
+      "keywords": [
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "body parts are source of valuable material"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "source of medicine or drug"
+        },
+        {
+          "grupo": "Positive Impacts",
+          "keyword": "research and education"
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Economic Importance for Humans: Negative",
+      "paragrafos": [
+        "False gharials are not considered to be a threat to humans. There has been only one documented case of an attack on a human, and one documented attack on a cow in eastern Kalimantan."
+      ],
+      "keywords": [
+        {
+          "grupo": "Negative Impacts",
+          "keyword": "injures humans",
+          "qualificadores": [
+            "bites or stings"
+          ]
+        }
+      ],
+      "dados": []
+    },
+    {
+      "titulo": "Conservation Status",
+      "paragrafos": [
+        "Since the 1890s, sightings and captures of wild specimens have been rare, and it has become increasingly difficult for researchers to locate any individuals for study. Populations, which tend to be very small, are restricted to small patches of swamp or forest. There has been a significant decline in the density of populations since the 1940s. In 2000 this species was assessed by the Crocodile Specialist Group and reported as endangered, with an estimate of less than 2,500 individuals remaining in the wild. More surveys must be conducted to determine the number of individuals remaining before a conservation plan can be developed. The Crocodile Specialist Group Tomistoma Task Force (CSG-TTF) has conducted fundraising for field research and international awareness, and produced reports on conservation priorities and captive breeding. False gharials are threatened by many factors including habitat loss through forest fires, drainage of wetlands, logging, agriculture development, slash and burn agriculture, and dam building. These activities have reduced this species' range in Sumatra by 30-40%. False gharials are now legally protected throughout their entire range, but enforcement of laws has been insufficient to maintain stable populations and breeding habitat. Trade of the species is also prohibited by law, but not well enforced."
+      ],
+      "keywords": [],
+      "dados": [
+        {
+          "titulo": "IUCN Red List",
+          "valores": [
+            "Endangered"
+          ]
+        },
+        {
+          "titulo": "US Federal List",
+          "valores": [
+            "Endangered",
+            "No special status"
+          ]
+        },
+        {
+          "titulo": "CITES",
+          "valores": [
+            "Appendix I"
+          ]
+        },
+        {
+          "titulo": "State of Michigan List",
+          "valores": [
+            "No special status"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Other Comments",
+      "paragrafos": [
+        "There is debate over this species’ taxonomic classification. False gharials are currently listed included in the family Crocodylidae based on fossil evidence and morphological similarities to extant crocodiles. Other data, including biochemical, immunological and molecular characters suggest a closer relationship to the family Gavialidae. Studies of nuclear genes suggest the grouping of tomistomine and gavialine crocodilians into one taxon, which would comprise a sister group to the Crocodylidae. Other crocodilian researchers suggest considering Tomistominae and Gavialinae as sister taxa."
+      ],
+      "keywords": [],
+      "dados": []
+    }
+  ]
+}

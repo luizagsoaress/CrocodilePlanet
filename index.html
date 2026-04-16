@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.23.0/sweetalert2.all.min.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/logo.svg" type="image/svg">
+    <title>Inicio</title>
+</head>
+<body>
+    <div class="container-fluid p-0">
+        <div class="navbar nav">
+            <div class="logo_span_title"><a href="index.html" class="logo_title_1">Crocodile<span class="logo_title_2">Planet</span></a></div>
+            <div class="nav_link_container">
+                <a href="#" class="nav_link" data-bs-toggle="modal" data-bs-target = "#sobreModal">About</a>
+                <div class="divisor">|</div>
+                <a href="https://github.com/luizagsoaress" class="nav_link">Github</a>
+                <a href="https://www.linkedin.com/in/luizagsoaress" class="nav_link">Linkedin</a>
+                <a href="#" class="nav_link" data-bs-toggle="modal" data-bs-target = "#especiesModal">species</a>
+            </div>
+        </div>
+
+        <div class="modal fade" id="sobreModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLongTitle">About</h5>
+            </div>
+            <div class="modal-body">
+    			<p>This website was developed as a study project on HTML5, CSS, JavaScript, and web scraping. The goal of the site is to gather information about the order Crocodylia in one place, for educational purposes.</p>
+			</div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+            </div>
+        </div>
+        </div>
+        
+        <div class="modal fade" id="especiesModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLongTitle">Available species: </h5>
+            </div>
+            <div class="modal-body">
+    			<p>You can find more information about all these 19 species:</p>
+    
+    			<ul>
+        			<li>Alligator mississippiensis</li>
+        			<li>Alligator sinensis</li>
+        			<li>Caiman crocodilus</li>
+        			<li>Caiman latirostris</li>
+        			<li>Caiman yacare</li>
+        			<li>Crocodylus acutus</li>
+        			<li>Crocodylus johnsoni</li>
+        			<li>Crocodylus mindorensis</li>
+        			<li>Crocodylus moreletii</li>
+        			<li>Crocodylus novaeguineae</li>
+        			<li>Crocodylus palustris</li>
+        			<li>Crocodylus porosus</li>
+        			<li>Crocodylus rhombifer</li>
+        			<li>Paleosuchus palpebrosus</li>
+        			<li>Paleosuchus trigonatus</li>
+        			<li>Gavialis gangeticus</li>
+        			<li>Mecistops cataphractus</li>
+        			<li>Melanosuchus niger</li>
+        			<li>Tomistoma schlegelii</li>
+    			</ul>
+			</div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+            </div>
+        </div>
+        </div>
+
+        <div class="banner_container">
+            <div class="banner_background">
+                <img src="images/banner.jpg" alt="banner" class="banner_image">
+            </div>
+            <div class="banner_text">
+                <div style="width: 80%; height: auto; flex-direction: column; display: flex; justify-content: center; align-items: start;">
+                    <h1 class="h1_text_title">Crocodylia Order</h1>
+                    <span class="span_text_subtitle">Discover one of the oldest orders of reptiles still alive on the planet.</span>
+                </div>
+                <div class="search_container">
+                    <input type="search" class="search_input" placeholder="Search for more information about the order Crocodylia…">
+                    <button class="search_btn">Search</button>
+                </div>
+                <div style="width: 80%; height: auto; flex-direction: column; display: flex; justify-content: center; align-items: start; padding: 10px 0;">
+                    <span class="w_span"><i class="fa-solid fa-circle-info me-2"></i>Enter a species popular or scientific name in english. See more in the “species” section at the top of the screen.</span>
+                </div>
+            </div>
+        </div>
+        <div class="info_container d-flex">
+            <div class="info_wrapper">
+                <h1 class="h1_info_title">Crocodylia</h1>
+                <span class="span_info_subtitle">Information about the order Crocodylia</span>
+                <div class="cont_container">
+                	<div class="opt_cont">
+                		<div class="options_container">
+                        	<ul class="op_cont">
+                            	<a href="#" class="info_btn"><i class="fa-solid fa-newspaper"></i>Information</a>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<a href="#" class="images_btn"><i class="fa-regular fa-images"></i>Pictures</a>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<button href="#" disabled="true" class="sound_btn"><i class="fa-solid fa-volume-high"></i>Sounds</button>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<button href="#" disabled="true" class="maps_btn"><i class="fa-solid fa-location-dot"></i>Maps</button>
+                        	</ul>
+                    	</div>
+                	</div>
+                    <div class="cont_info_text">
+                        <p>Crocodilians, along with birds, are the only survivors of the once-prevalent Archosauria. During the Mesozoic (245-65 million years ago) this group, including dinosaurs and other reptiles, dominated life on all continents and in the oceans. Most or all of crocodilians' adaptations had already evolved by the late Triassic (about 200 million years ago). Crocodilians are the most advanced surviving reptiles; many of their features are more similar to mammals or birds than to other reptiles.</p>
+
+<p>There are only a few members, and all modern crocodilians have adapted to a semi-aquatic life, although as recently as 3000 years ago there may have been a terrestrial crocodilian species on New Caledonia. Some crocodiles may venture into larger bodies of fresh or salt water, but all must lay their eggs on dry land. Most crocodilians live in the tropics. The only exceptions are the American alligator (<em>Alligator mississippiensis</em>) and the Chinese alligator (<em>Alligator sinensis</em>), and they still cannot tolerate climates colder than temperate climates. No crocodilians venture out of lowlands; it is speculated that none ever lived above 1000 meters (3260 feet) above sea level.</p>
+
+<p>There are three families of Crocodylia, with 23 species total.</p>
+
+                        <p style="font-weight: 600;">Learn more</p>
+
+<p>All crocodilians have a similar body shape, with a head held horizontally in front of the body, four legs which project from the sides, heavy scales which function as armor, and a heavy muscular tail. Their front feet have five separate toes and their rear feet have four partially-webbed toes. Their eyes are on the top of their head, close together to allow for binocular vision (the field of vision of the two eyes intersects, to provide more accurate depth perception in front of the animal). The nostrils are crescent-shaped and valvular, and set at the end of the snout, which allows breathing even when the animal is almost entirely submerged.</p>
+
+<p>Crocodilians range in size from Cuvier's dwarf caiman, which only grows to about 1.5 meters (five feet) long, to the Indopacific crocodile, which grows to 7 meters (23 feet) long. Male crocodilians are larger than females.</p>
+
+<p>Their skin is covered with non-overlapping scales composed of the protein keratin and often studded with bony plates called scutes. (Lizard scales are similar, but lack the bony plates.) The scales are shed individually, so crocodilians do not molt (shed their skin all at once) like snakes do. This skin does not provide much insulation, preventing crocodilians from inhabiting cooler climates.</p>
+
+<p>Crocodilians' normal gait is with their bodies off the ground; their ankles swivel to allow their legs to be almost underneath their body, making their gait resemble mammals'. No other reptiles move in this way. Crocodilians can also run by simply speeding up their walk; in smaller crocodilians this may change the gait into a "gallop" in which the animal appears to be bouncing; some may acheive speeds of 10 miles per hour (17 kph). Crocodilians can also move like lizards, moving one foot at a time with their bellies scraping on the ground; they also use this mode of movement when sliding down a river bank when frightened and sometimes occurs when they are running and their legs get out of sync.</p>
+
+<p>Crocodiles swim with back-and-forth movements of their tail. Most of the time crocodilians cruise slowly through the water, holding their legs against their body to reduce drag. They are also capable of great bursts of speed, including a "tail walk" like dolphins do, in which their head and body are held vertically out of the water.</p>
+
+<p>All crocodilians lay eggs in nests made out of plant material and/or mud; the nests may dry so hard that hatchlings would be trapped inside without help. Adults, especially mothers, often guard nests. All eggs in a nest hatch at the same time, and the entire brood leaves the nest at once. Adults will respond aggressively to hatchlings' distress cries, and mothers (and fathers, in some species) may attend hatchlings for several weeks. Crocodilians from the same brood stay together at least while they are young; in some species family groups stay together much longer.</p>
+
+<p>Crocodilians' senses of smell, sight, and hearing are well developed. Their ears are covered by flaps which close to prevent water from entering them. Crocodilians' eyes are immobile spheres covered by three eyelids: the third eyelid, the nictitating membrane, is transparent, but protects the eye from water. They have vertical, cat-like pupils which dilate to allow them to see well in the dark. A layer of tapetum at the back of their eyes greatly increases their ability to see at night as well; this also makes their eyes glow in the dark. Crocodilians do not see well underwater.</p>
+
+<p>Crocodilians have an elongate open-ear canal. They have two openings in their skull behind their eye sockets; it has been suggested that these openings help the attachment or functioning of crocodilians' powerful jaw muscles.</p>
+
+<p>Their thoracic and abdominal cavities are separated by a muscular diaphragm, used in breathing. Their nostrils close when the animal dives; the nostrils are separated from the mouth by a bony palate (like mammals have, although other reptiles don't) and a valve in the back of the mouth. This allows crocodilians to breathe when their entire body except their nostrils are submerged, and also when holding prey.</p>
+
+<p>Crocodilians' hearts have four chambers like mammals and birds, but there is a pore between the left and right ventricles which allows some mixing.</p>
+
+<p>Crocodilians are poikilothermic (cold-blooded), and can only regulate their internal body temperature by arranging for their environment to warm them. Temperate species will bask in the sun during the day to raise their body temperature, returning to the water to cool off; they mostly hunt at night, leaving the daytime for basking in the sun. Opening their mouths can also cool them off, since the large exposed wet surface allows much evaporation. Tropical species may avoid the hot sun by remaining under water or mud during the day. Some crocodilians also estivate (sleep out the summer). Alligators, which live in temperate regions, may remain completely submerged except for their nostrils when the air is very cold in the winter. After feeding, crocodilians tend to seek more heat, as it speeds digestion.</p>
+
+<p>Sexual maturity is reached once crocodilians reach a certain age and size (both are important: a crocodilian not big enough to become sexually mature may not, even if it is old enough). Crocodilians' sex is determined by the temperature of the environment at a critical stage in development; there is no X or Y chromosome, like birds and mammals have. Crocodilians continue to grow their entire lives, even after sexual maturity has been reached.</p>
+
+<p>Crocodilians' teeth are mostly identical, thick-walled cones embedded in the outside of the jaw. Rear teeth are more cylindrical and blunter than front teeth. The teeth are not cemented into the jaw but simply attached to the outside, and can be broken off. Crocodilians can replace their teeth an indefinite number of times (as opposed to mammals, which only replace individual teeth once). Crocodilians do not have lips and their mouths leak when closed.</p>
+
+<p>Their stomachs are the most acidic recorded for any vertebrate, allowing them to digest even the bones and shells of prey animals. Their digestion is also aided by a muscular gizzard containing stones to help break down food.</p>
+
+<p>All crocodilians have strong jaw muscles for biting and holding prey. They are all entirely carnivorous. Prey is not chewed or ground in the mouth: once it is impaled on the sharp teeth, it is swallowed whole. Crocodilians need not feed often. A study on Nile crocodiles indicated that they usually eat only about 50 full meals a year. While their staple food is always fish, large crocodilians may eat mammals; smaller ones' diet may include insects, tadpoles, frogs, snails, crabs, shrimps, birds and small fishes. Snakes, molluscs, turtles and bats may also be eaten. Crocodilians are opportunistic hunters; they eat whatever they can catch if they are hungry. Flying prey can be caught by the crocodilians leaping into the air with thrusts of their powerful tail. Some larger crocodilians may also eat humans.</p>
+
+<p>Food is stored as fat in the animals' tails, backs, and elsewhere in the body; up to 60% of the food intake may be converted to fat. This, the fact that they're poikilothermic (discussed above), and crocodilians' opportunistic hunting strategy allow crocodilians to survive for long periods with no food at all: large crocodilians may be able to survive up to two years between meals.</p>
+
+<p>Crocodilians hunt by lying concealed until some prey comes close to them. They are capable of very short bursts of high speed to catch prey, but cannot maintain speed to give chase if the initial attack is unsuccessful. These extreme bursts of speed also produce large amounts of lactic acid, which crocodilians are inefficient at removing; after an attack, they must rest to clean out their blood and replenish their oxygen supply.</p>
+
+<p>Crocodilians are normally solitary animals, but plentiful food may bring many individuals together. Some species have been observed to hunt cooperatively. Even when large numbers congregate, they do not seem to fight over food. When large prey is caught, another crocodile may help to dismember it, so that the pieces are small enough to eat. Polygyny (males mate with more than one female) has been observed in all species studied.</p>
+
+<p>Crocodilians communicate with each other by means of sounds, postures, motions, odors released by four scent glands, and by touch. Vocal sounds are made by forcing air through a voice box (larynx) in the throat. Young call to adults when in danger, but also are very vocal while being fed. Sounds (by the hatchlings themselves or by adults) also seem to keep young together. Adults also produce sounds to communicate with other adults. The most common adult sound is a loud, low roar which is repeated, and may be echoed by other adults. During mating, softer "purrs" are made. Threatened crocodilians may growl. Adults also grunt to signal to juveniles they will help, and may hiss while defending juveniles. They also communicate by slowly lifting their jaws off the ground with their mouth closed.</p>
+
+<p>Adults are territorial, and mark their territory by loudly slapping their head down on the water or snapping their jaws on the surface of the water. Dominant animals tend to swim higher in the water; other crocodilians of the same species communicate their submission by swimming lower in the water. Dominant animals control access to mates, choice nesting sites, food, basking sites, and living space. During drought, territories are forgotten as crocodilians crowd into the smaller remaining inhabitable area, although hierarchies are still observed. In some species and in some areas, territories are only maintained by males or only during mating season.</p>
+
+<p>Combat between crocodilians is rare, but does sometimes occur between animals of the same size competing for dominance. The two combatants line up next to each other facing opposite directions and bang the sides of their heads together; they also sometimes bite each other, but in either case they rarely cause any lasting damage.</p>
+                    
+                        <p style="font-weight: 600;">References</p>
+
+                        <p>Cogger, H. e R. Zweifel. 1998. <em>Encyclopedia of Reptiles and Amphibians</em>. Academic Press, San Diego, CA.</p>
+
+                        <p>Ross, C.A. e Stephen Garnett. 1989. <em>Crocodiles and Alligators</em>. Facts on File, Inc. Nova York.</p>
+
+                        <p>Rue III, Leonard Lee. 1994. <em>Alligators &amp; Crocodiles</em>. Todtri Productions Limited. Nova York.</p>
+
+                        <p>Website Animal Diversity: <a href="https://animaldiversity.org/accounts/Crocodylia/pictures/" style="text-decoration: none; font-style: italic;">https://animaldiversity.org</a></p>
+                    </div>
+                    <div class="side_info d-flex">
+                        <div class="info_image_container">
+                            <img src="images/p1.jpg" alt="img" class="info_image">
+                        </div>
+                        <h1 class="h1_info_class">Scientific Classification</h1>		
+                        <svg width="275" height="248" viewBox="0 0 320 288" xmlns="http://www.w3.org/2000/svg">
+    						<defs>
+        						<clipPath id="clipNome2">
+            						<rect x="110" y="0" width="200" height="288"/>
+        						</clipPath>
+    						</defs>
+						
+    						<rect x="0" y="0" width="318" height="288" rx="8" fill="white" stroke="#e9ecef" stroke-width="1.5"/>
+						
+    						<rect x="1" y="1" width="316" height="46" rx="7" fill="#F4F5F6"/>
+    						<rect x="1" y="95"  width="316" height="48" fill="#F4F5F6"/>
+    						<rect x="1" y="191" width="316" height="48" fill="#F4F5F6"/>
+						
+    						<line x1="100" y1="1" x2="100" y2="287" stroke="#E2E4E6" stroke-width="1"/>
+						
+    						<line x1="1" y1="47"  x2="316" y2="47"  stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1" y1="95"  x2="316" y2="95"  stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1" y1="143" x2="316" y2="143" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1" y1="191" x2="316" y2="191" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1" y1="239" x2="316" y2="239" stroke="#E2E4E6" stroke-width="1"/>
+						
+    						<g font-family="sans-serif" font-size="14" fill="#333">
+        						<text x="16"  y="24" font-weight="bold" dominant-baseline="central">Rank</text>
+        						<text x="16"  y="71"  dominant-baseline="central">Kingdom</text>
+        						<text x="16"  y="119" dominant-baseline="central">Phylum</text>
+        						<text x="16"  y="167" dominant-baseline="central">Subphylum</text>
+        						<text x="16"  y="215" dominant-baseline="central">Class</text>
+        						<text x="16"  y="263" dominant-baseline="central">Order</text>
+						
+        						<g clip-path="url(#clipNome2)">
+            						<text x="110" y="24" font-weight="bold" dominant-baseline="central">Scientific Name</text>
+            						<text x="110" y="71"  dominant-baseline="central">Animalia</text>
+            						<text x="110" y="119" dominant-baseline="central">Chordata</text>
+            						<text x="110" y="167" dominant-baseline="central">Vertebrata</text>
+            						<text x="110" y="215" dominant-baseline="central">Reptilia</text>
+            						<text x="110" y="263" dominant-baseline="central">Crocodylia</text>
+        						</g>
+    						</g>
+						</svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="photos_container d-none">
+            <div class="info_wrapper">
+                <h1 class="h1_info_title">Crocodylia</h1>
+                <span class="span_info_subtitle">Informações sobre a ordem Crocodylia</span>
+                <div class="cont_container">
+                    <div class="opt_cont">
+                		<div class="options_container">
+                        	<ul class="op_cont">
+                            	<a href="#" class="info_btn"><i class="fa-solid fa-newspaper"></i>Information</a>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<a href="#" class="images_btn"><i class="fa-regular fa-images"></i>Pictures</a>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<button href="#" disabled="true" class="sound_btn"><i class="fa-solid fa-volume-high"></i>Sounds</button>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<button href="#" disabled="true" class="maps_btn"><i class="fa-solid fa-location-dot"></i>Maps</button>
+                        	</ul>
+                    	</div>
+                	</div>
+                    <div class="cont_image_container">
+                        <h1 class="h1_title_image"></h1>
+                        <div class="cont_image">
+
+                        </div>
+                        <menu class="list_menu">
+                            <div class="d-flex flex-row">
+                                <li>
+                                    <button href="#" class="prev_btn">&larr; Previous</button>
+                                </li>
+                                <li>
+                                    <button href="#" class="next_btn ms-2">Next &rarr;</button>
+                                </li>
+                            </div>
+
+                            <div class="page_indicator_image">1</div>
+                        </menu>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="modal fade" id="modalGeo" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        	<div class="modal-dialog modal-dialog-centered" role="document">
+            	<div class="modal-content">
+            	<div class="modal-header">
+                	<h5 class="modal-title geoModalTitulo" id="exampleModalLongTitle"></h5>
+                	<button type="button" class="btn btn-close" data-bs-dismiss="modal"></button>
+            	</div>
+            	<div class="modal-body">
+                	<img src ="" class="image_geo">
+            	</div>
+            	</div>
+        	</div>
+        </div>
+
+        <div class="search_res_container d-none">
+            <div class="info_wrapper">
+                <h1 class="search_res_title"></h1>
+                <span class="search_res_subtitle"></span>
+                <div class="cont_container">
+                    <div class="opt_cont">
+                		<div class="options_container">
+                        	<ul class="op_cont">
+                            	<a href="#" class="info_btn"><i class="fa-solid fa-newspaper"></i>Information</a>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<a href="#" class="images_btn"><i class="fa-regular fa-images"></i>Pictures</a>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<button href="#" disabled="true" class="sound_btn"><i class="fa-solid fa-volume-high"></i>Sounds</button>
+                        	</ul>
+                        	<ul class="op_cont">
+                            	<button href="#" disabled="true" class="maps_btn"><i class="fa-solid fa-location-dot"></i>Maps</button>
+                        	</ul>
+                    	</div>
+                	</div>
+                    <div class="search_res_text">
+                        
+                    </div>
+                    <div class="search_res_image_container d-none"> 
+                    	<div class="search_res_image"> 
+        
+                    	</div>
+                    	<menu class="list_menu">
+                            <div class="d-flex flex-row">
+                                <li>
+                                    <button href="#" class="prev_btn_desativado" disabled="true">&larr; Previous</button>
+                                </li>
+                                <li>
+                                    <button href="#" class="next_btn_desativado ms-2" disabled="true">Next &rarr;</button>
+                                </li>
+                            </div>
+                            <div class="page_indicator_image">1</div>
+                        </menu>
+                    </div>
+                    <div class="side_info d-flex">
+                        <div class="info_image_container">
+                            <img src="" alt="img" class="res_image">
+                        </div>
+                        <h1 class="h1_info_class">Scientific Classification</h1>
+                       <svg width="275" height="387" viewBox="0 0 320 450" xmlns="http://www.w3.org/2000/svg">
+    						<defs>
+        						<clipPath id="clipNome">
+            						<rect x="110" y="0" width="200" height="450"/>
+        						</clipPath>
+    						</defs>
+						
+    						<rect x="0" y="0" width="318" height="430" rx="8" fill="white" stroke="#EDEDED" stroke-width="1.5"/>
+    						
+    						<rect x="1" y="1"   width="316" height="46" rx="7" fill="#F4F5F6"/>
+    						<rect x="1" y="95"  width="316" height="48" fill="#F4F5F6"/>
+    						<rect x="1" y="191" width="316" height="48" fill="#F4F5F6"/>
+    						<rect x="1" y="287" width="316" height="48" fill="#F4F5F6"/>
+    						<rect x="1" y="383" width="316" height="48" fill="#F4F5F6"/>
+    						
+    						<line x1="100" y1="1"   x2="100" y2="431" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="47"  x2="317" y2="47"  stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="95"  x2="317" y2="95"  stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="143" x2="317" y2="143" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="191" x2="317" y2="191" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="239" x2="317" y2="239" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="287" x2="317" y2="287" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="335" x2="317" y2="335" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="383" x2="317" y2="383" stroke="#E2E4E6" stroke-width="1"/>
+    						<line x1="1"   y1="431" x2="317" y2="431" stroke="#E2E4E6" stroke-width="1"/>
+    						
+    						<g font-family="sans-serif" font-size="14" fill="#333">
+        						<text x="16" y="24" font-weight="bold" dominant-baseline="central">Rank</text>
+        						<text class="t1_0" x="16" y="71" dominant-baseline="central"></text>
+        						<text class="t1_1" x="16" y="119" dominant-baseline="central"></text>
+        						<text class="t1_2" x="16" y="167" dominant-baseline="central"></text>
+        						<text class="t1_3" x="16" y="215" dominant-baseline="central"></text>
+        						<text class="t1_4" x="16" y="263" dominant-baseline="central"></text>
+        						<text class="t1_5" x="16" y="311" dominant-baseline="central"></text>
+        						<text class="t1_6" x="16" y="359" dominant-baseline="central"></text>
+        						<text class="t1_7" x="16" y="407" dominant-baseline="central"></text>
+        						
+        						<g clip-path="url(#clipNome)">
+            						<text x="110" y="24" font-weight="bold" dominant-baseline="central">Scientific Name</text>
+            						<text class="t2_0" x="110" y="71" dominant-baseline="central"></text>
+            						<text class="t2_1" x="110" y="119" dominant-baseline="central"></text>
+            						<text class="t2_2" x="110" y="167" dominant-baseline="central"></text>
+            						<text class="t2_3" x="110" y="215" dominant-baseline="central"></text>
+            						<text class="t2_4" x="110" y="263" dominant-baseline="central"></text>
+            						<text class="t2_5" x="110" y="311" dominant-baseline="central"></text>
+            						<text class="t2_6" x="110" y="359" dominant-baseline="central"></text>
+            						<text class="t2_7" x="110" y="407" dominant-baseline="central"></text>
+        						</g>
+    						</g>
+						</svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-color p-4 mt-4 w-100">
+            <div class="row">
+                <div class="col-12 col-sm-6 text-center text-sm-start">
+                    &copy; <a href="#" style="color: white; text-decoration: none; font-weight: 600;">Crocodile</a><a href="#" style="color: #F5C842; text-decoration: none; font-weight: 600;">Planet</a>, All Right Reserved.
+                </div>
+                <div class="col-12 col-sm-6 text-center text-sm-end">
+                    Developed by <a href="https://github.com/luizagsoaress">luizagsoaress</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
