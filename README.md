@@ -36,5 +36,5 @@ As you can see above and below, after performing the search, the system displays
 
 ![image](./images/photo_4.png)
 
-To see the full information, [check it here](https://teste.com).
+To see the full information, [check it here](https://luizagsoaress.github.io/CrocodilePlanet).
 
